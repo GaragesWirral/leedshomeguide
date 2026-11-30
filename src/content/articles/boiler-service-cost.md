@@ -29,6 +29,8 @@ faqs:
     a: "Less.co.uk found an average of £157 from 14 firms. Checkatrade gives a lower range of £75 to £110 plus VAT, so get a quote from an OFTEC registered engineer."
   - q: "Is a boiler service plan worth it?"
     a: "Less.co.uk found local firms charge about £10 a month on average. A plan spreads the cost and some include repairs, but check what is covered and whether older boilers are excluded."
+  - q: "When should I get my boiler serviced?"
+    a: "Once a year, around the same date as the last one. Late spring and summer are usually the easiest times to book a service, as heating engineers are busiest with breakdowns in autumn and winter."
   - q: "How often should I service my boiler?"
     a: "Once a year. Most manufacturer warranties need a yearly service, and landlords must have a gas safety check every 12 months."
 ---
@@ -56,7 +58,7 @@ A boiler service is one of the cheapest home jobs to book each year, and one of 
 
 Less.co.uk notes that its North West and North East figures come from fewer than 10 firms, so treat them as a rough guide. The Yorkshire figure is based on 17 firms.
 
-## Landlord certificates and service plans
+## Landlord certificates, service plans and boiler cover
 
 | Job | Average | Typical range | Source |
 |---|---|---|---|
@@ -70,9 +72,15 @@ Booking the service and the gas safety check together saved landlords about £46
 
 Landlords must have a gas safety check done every 12 months by a Gas Safe registered engineer. The Health and Safety Executive says existing tenants must get a copy of the record within 28 days of the check, new tenants must get one before they move in, and records must be kept for at least two years. A check can be done up to 2 months early without changing the yearly deadline.
 
-## What a boiler service includes
+## What does a boiler service include?
 
-A Gas Safe registered engineer should check the boiler, flue and controls, clean and inspect the main parts, test the gas pressure and flue gases with an analyser, and fill in the boiler logbook. Checkatrade's expert notes that you should get a written service record at the end.
+A full boiler service should be done by a qualified Gas Safe registered engineer. They should check the boiler, flue and controls, clean and inspect the main parts, test the gas pressure and flue gases with an analyser, and fill in the boiler logbook. Checkatrade's expert notes that you should get a written service record at the end. They will also check the boiler pressure and look for signs of gas leaks around the boiler and other gas appliances, so you know the boiler is safe.
+
+## Is an annual boiler service worth it?
+
+For most homes, yes. An annual service keeps your warranty valid, as most manufacturers need the boiler serviced every year by a Gas Safe engineer, and a regular service picks up small faults before they turn into a breakdown. A one off gas boiler service at the typical price of about £95 is far less than the average boiler repair, which Checkatrade puts at about £300.
+
+If you have boiler cover or a boiler cover plan, check whether it already includes an annual service, as many do. Checkatrade puts boiler cover at about £8 to £30 a month, while Less.co.uk found local service plans at about £10 a month. Whatever the type of boiler, the best time to book a boiler service is late spring or summer, when engineers are less busy than in the first cold weeks of autumn.
 
 ## Have prices gone up?
 
@@ -80,4 +88,4 @@ Less.co.uk tracked the same firms back to 2019. The 20 firms it could trace that
 
 ## Finding a boiler engineer in Leeds
 
-See our list of [gas engineers in Leeds](/trades/gas-engineers/) and the page on [boiler servicing in Leeds](/trades/gas-engineers/boiler-service/). If the engineer finds a fault, see [boiler repair in Leeds](/trades/gas-engineers/boiler-repair/), and for replacement prices, see our [new boiler cost guide](/guides/new-boiler-cost/).
+When you book a service, ask for the price in writing and whether it includes VAT and parts. See our list of [gas engineers in Leeds](/trades/gas-engineers/) and the page on [boiler servicing in Leeds](/trades/gas-engineers/boiler-service/). If the engineer finds a fault, see [boiler repair in Leeds](/trades/gas-engineers/boiler-repair/), and for replacement prices, see our [new boiler cost guide](/guides/new-boiler-cost/).
