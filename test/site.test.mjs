@@ -74,14 +74,17 @@ test('landlord guide is linked from the guides list and the footer, with its pla
   const a = readFileSync(`${OUT}/guides/selective-licensing-leeds/index.html`, 'utf8');
   assert.match(a, /requires private landlords in designated areas/);
 });
-test('each trade page lists exactly 3 firms, and schema and counts agree', () => {
-  const live = JSON.parse(readFileSync('src/data/trades.json', 'utf8')).groups.flatMap((g) => g.trades.filter((t) => t.listing).map((t) => JSON.parse(readFileSync(`src/data/listings/${t.listing}.json`, 'utf8')).slug));
+test('each trade page lists 2 or 3 firms (up to 3, never padded), and schema and counts agree', () => {
+  const live = JSON.parse(readFileSync('src/data/trades.json', 'utf8')).groups.flatMap((g) => g.trades.filter((t) => t.listing).map((t) => JSON.parse(readFileSync(`src/data/listings/${t.listing}.json`, 'utf8'))));
   assert.ok(live.length >= 4, 'live trades found');
-  for (const p of live.map((s) => `trades/${s}/index.html`)) {
+  for (const c of live) {
+    const p = `trades/${c.slug}/index.html`;
+    const n = c.firms.length;
+    assert.ok(n === 2 || n === 3, `firm count in data for ${c.slug}`);
     const h = readFileSync(`${OUT}/${p}`, 'utf8');
-    assert.strictEqual((h.match(/<li class="card firm"/g) || []).length, 3, `card count on ${p}`);
-    assert.match(h, /"numberOfItems":3/, `ItemList count on ${p}`);
-    assert.match(h, /class="list-count">3 /, `visible count on ${p}`);
+    assert.strictEqual((h.match(/<li class="card firm"/g) || []).length, n, `card count on ${p}`);
+    assert.match(h, new RegExp(`"numberOfItems":${n}`), `ItemList count on ${p}`);
+    assert.match(h, new RegExp(`class="list-count">${n} `), `visible count on ${p}`);
   }
 });
 test('no copy claims the order is neutral or that no one can pay to rank', () => {
