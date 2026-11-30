@@ -272,3 +272,12 @@ test('sitemap: every URL has a real lastmod from src/data/lastmod.json (run npm 
   }
   assert.strictEqual(new Set(urls.map((u) => u[1])).size, urls.length, 'no duplicate URLs');
 });
+test('featured badge page: noindex, not in sitemap, badge image, brand only embed linking to a trade page', () => {
+  const h = readFileSync(`${OUT}/featured-badge/index.html`, 'utf8');
+  assert.match(h, /name="robots" content="noindex/);
+  assert.ok(existsSync(`${OUT}/badges/featured-2026.png`));
+  const ta = h.match(/<textarea id="badge-code"[^>]*>([^<]*)/)[1].replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  assert.match(ta, /^<a href="https:\/\/leedshomeguide\.co\.uk\/trades\/[a-z-]+\/" target="_blank" title="Featured on Leeds Home Guide 2026"><img src="https:\/\/leedshomeguide\.co\.uk\/badges\/featured-2026\.png" alt="Featured on Leeds Home Guide 2026"/);
+  assert.ok(!readFileSync(`${OUT}/sitemap.xml`, 'utf8').includes('featured-badge'));
+  assert.ok(!/—|–/.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), 'long dash');
+});

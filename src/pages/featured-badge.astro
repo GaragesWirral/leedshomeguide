@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT_EMAIL } from '../site.config';
+import { categories } from '../lib/data';
+// Hidden badge page for firms we list: not in the menu or the sitemap, noindex.
+// Link from outreach emails as /featured-badge/?firm=<domain> to preselect the firm.
+const SITE = 'https://leedshomeguide.co.uk';
+const IMG = `${SITE}/badges/featured-2026.png`;
+const LABEL = 'Featured on Leeds Home Guide 2026';
+const code = (slug: string) => `<a href="${SITE}/trades/${slug}/" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
+const first = categories[0];
+---
+<Base title="Your Featured on Leeds Home Guide 2026 badge" description="The Featured on Leeds Home Guide 2026 badge for firms in our Leeds trade lists, with the code to add it to your website and help if you need it." path="/featured-badge/" noindex>
+  <section class="page-head"><div class="wrap narrow"><p class="crumbs"><a href="/">Home</a> › Featured badge</p><h1>Your Leeds Home Guide badge</h1><p class="lede">If your business is in one of our Leeds trade lists, you are welcome to show this badge on your website.</p></div></section>
+  <article class="wrap narrow prose badge-page">
+    <div class="badge-show">
+      <img src="/badges/featured-2026.png" alt={LABEL} width="200" height="200" />
+      <div>
+        <h2>Featured on Leeds Home Guide 2026</h2>
+        <p>The badge links to the page your business appears on, so customers can see your listing.</p>
+        <p class="meta"><a href="/badges/featured-2026.png" download>Download the image (PNG)</a></p>
+      </div>
+    </div>
+    <h2>1. Pick your business</h2>
+    <label class="badge-label" for="badge-firm">Your business</label>
+    <select id="badge-firm" class="badge-select">
+      {categories.map((c) => (
+        <optgroup label={c.name}>
+          {c.firms.map((f) => <option value={c.slug} data-domain={f.domain} selected={c === first && f === first.firms[0]}>{f.name}</option>)}
+        </optgroup>
+      ))}
+    </select>
+    <h2>2. Copy the code</h2>
+    <textarea id="badge-code" class="badge-code" readonly rows="5">{code(first.slug)}</textarea>
+    <p><button type="button" class="btn" id="badge-copy">Copy code</button> <span id="badge-done" class="meta" aria-live="polite"></span></p>
+    <h2>3. Paste it on your site</h2>
+    <ul>
+      <li><b>WordPress:</b> add a Custom HTML block (or widget in your footer) and paste the code in.</li>
+      <li><b>Wix:</b> Add, then Embed code, then Embed HTML, and paste it in.</li>
+      <li><b>Squarespace:</b> add a Code block and paste it in.</li>
+      <li><b>Someone else runs your site?</b> Forward this page to them, it has everything they need.</li>
+    </ul>
+    <h2>Need a hand?</h2>
+    <p>Email <a href={`mailto:${CONTACT_EMAIL}?subject=Leeds%20Home%20Guide%20badge`}>{CONTACT_EMAIL}</a> with your business name, or the email of whoever looks after your website, and we will send it to them.</p>
+  </article>
+  <script is:inline define:vars={{ SITE, IMG, LABEL }}>
+    const sel = document.getElementById('badge-firm');
+    const box = document.getElementById('badge-code');
+    const done = document.getElementById('badge-done');
+    const make = (slug) => `<a href="${SITE}/trades/${slug}/" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
+    const want = new URLSearchParams(location.search).get('firm');
+    if (want) { const o = [...sel.options].find((x) => x.dataset.domain === want.replace(/^www\./, '')); if (o) o.selected = true; }
+    const upd = () => { box.value = make(sel.value); done.textContent = ''; };
+    sel.addEventListener('change', upd); upd();
+    document.getElementById('badge-copy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(box.value); } catch { box.select(); document.execCommand('copy'); }
+      done.textContent = 'Copied. Now paste it on your site.';
+    });
+  </script>
+</Base>
