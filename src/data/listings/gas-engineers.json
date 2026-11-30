@@ -1,0 +1,160 @@
+{
+  "name": "Gas and heating engineers",
+  "title": "Best Gas Engineers in Leeds",
+  "slug": "gas-engineers",
+  "kicker": "BOILERS AND HEATING",
+  "intro": "A boiler that has stopped working, an annual service that is overdue or a new boiler to plan. Below are 3 gas and heating engineers in Leeds with strong Google reviews, what each one does and how to check an engineer is Gas Safe registered before they start.",
+  "services_hint": "Boiler servicing, repairs and new boilers",
+  "seo_title": "Gas Engineers Leeds: 3 Local Boiler and Heating Engineers (2026)",
+  "seo_desc": "Gas engineers in Leeds: 3 local boiler and heating firms with strong Google reviews. Boiler servicing, repairs and installs, and how to check Gas Safe registration.",
+  "h1": "Gas engineers in Leeds: 3 local boiler and heating engineers",
+  "list_label": "gas and heating engineers in Leeds",
+  "checks": [
+    "Ask to see the engineer's Gas Safe ID card, and check the number on the Gas Safe Register before any gas work starts.",
+    "Ask for a fixed price in writing, and what it includes, such as a system flush, a magnetic filter and registering the boiler warranty.",
+    "For a service, ask what the engineer will check and whether you will get a written service record."
+  ],
+  "firms": [
+    {
+      "name": "Heatwise Heating",
+      "domain": "heatwiseheating.co.uk",
+      "url": "https://www.heatwiseheating.co.uk/",
+      "phone": "0113 268 8570",
+      "area": "Moortown, Leeds LS17",
+      "rating": {
+        "score": "5.0",
+        "count": 364,
+        "url": "https://www.google.com/maps/search/?api=1&query=Heatwise+Plumbing+Limited+Leeds",
+        "read": "30 November 2026"
+      },
+      "claims": [
+        "Heatwise Plumbing Limited: Companies House 08283284, active since 2012",
+        "Family run heating business",
+        "Fixed prices quoted before work starts"
+      ],
+      "services": [
+        "New boiler installation",
+        "Boiler servicing and repairs",
+        "Powerflushing and smart heating controls"
+      ],
+      "why": "A family run heating firm based in Moortown, covering north Leeds areas such as Alwoodley, Roundhay, Chapel Allerton and Meanwood. It has one of the highest numbers of Google reviews of any boiler firm we found in Leeds, and it quotes a fixed price for new boilers.",
+      "logo": "/firm-logos/heatwise.webp",
+      "logo_bg": "light"
+    },
+    {
+      "name": "Mark Thompson Heating",
+      "domain": "markthompsonheating.com",
+      "url": "https://www.markthompsonheating.com/",
+      "phone": "0113 259 0088",
+      "area": "Horsforth, Leeds LS18",
+      "rating": {
+        "score": "5.0",
+        "count": 135,
+        "url": "https://www.google.com/maps/search/?api=1&query=Mark+Thompson+Leeds+Ltd+Horsforth",
+        "read": "30 November 2026"
+      },
+      "claims": [
+        "Mark Thompson (Leeds) Limited: Companies House 04203847, active since 2001",
+        "Which? Trusted Trader, listed on the Which? Trusted Traders site",
+        "Heating homes in Leeds since 1991"
+      ],
+      "services": [
+        "Gas and oil boilers",
+        "Heat pumps and underfloor heating",
+        "Landlord gas safety certificates"
+      ],
+      "why": "A long running heating firm in Horsforth that works across Leeds and West Yorkshire, including Harrogate, Ilkley and Wetherby. It services and fits gas and oil boilers, which helps if your home is off the gas grid, and it also installs heat pumps.",
+      "logo": "/firm-logos/markthompson.webp",
+      "logo_bg": "light"
+    },
+    {
+      "name": "iPlumb Leeds",
+      "domain": "iplumbleeds.co.uk",
+      "url": "https://www.iplumbleeds.co.uk/",
+      "phone": "07493 583242",
+      "area": "Morley, Leeds LS27",
+      "rating": {
+        "score": "5.0",
+        "count": 495,
+        "url": "https://www.google.com/maps/search/?api=1&query=iPlumb+Leeds+Morley",
+        "read": "30 November 2026"
+      },
+      "claims": [
+        "No company number shown on its website",
+        "Open 365 days a year",
+        "Free quotes and home surveys"
+      ],
+      "services": [
+        "Boiler supply and installation",
+        "Boiler servicing and repairs",
+        "Bathrooms and kitchens"
+      ],
+      "why": "A plumbing and heating firm based in Morley, south west of the city, with the largest number of Google reviews of any boiler firm we found in Leeds. It works every day of the year, which helps when a boiler breaks down at a weekend.",
+      "logo": "/firm-logos/iplumbleeds.webp",
+      "logo_bg": "light"
+    }
+  ],
+  "guide": [
+    {
+      "h2": "Check the engineer is Gas Safe registered",
+      "p": [
+        "By law, anyone working on a gas boiler, cooker or fire must be on the Gas Safe Register. Every registered engineer carries a Gas Safe ID card with their photo, licence number and the types of gas work they are qualified to do. Ask to see it, and check the number on the Gas Safe Register website or by phone before work starts."
+      ]
+    },
+    {
+      "h2": "How much does a boiler service cost in Leeds?",
+      "p": [
+        "A survey of 120 heating firms by Less.co.uk in October 2026 found a typical gas boiler service costs about £95, and about £90 for firms in Yorkshire. Checkatrade gives £80 to £120 for a one off gas boiler service. See our <a href=\"/guides/boiler-service-cost/\">boiler service cost guide</a> for oil boilers, landlord certificates and service plans."
+      ]
+    },
+    {
+      "h2": "Boiler service, repair or a new boiler?",
+      "ul": [
+        "A service once a year keeps the boiler safe, efficient and within most manufacturer warranties",
+        "A repair is usually worth it on a boiler that is fairly new and has not broken down often",
+        "A new boiler may make more sense if repairs keep adding up, parts are hard to get or the boiler is over 15 years old",
+        "For prices on new boilers, see our <a href=\"/guides/new-boiler-cost/\">new boiler cost guide</a>"
+      ]
+    },
+    {
+      "h2": "Landlord gas safety certificates",
+      "p": [
+        "Landlords must have a gas safety check done every 12 months by a Gas Safe registered engineer. The Health and Safety Executive says existing tenants must get a copy within 28 days, new tenants before they move in, and records must be kept for at least two years. Many Leeds engineers can do the check at the same visit as the boiler service."
+      ]
+    },
+    {
+      "h2": "Emergency boiler breakdowns",
+      "p": [
+        "If you smell gas, leave the house, do not use switches and call the National Gas Emergency Service on 0800 111 999. For a boiler that has stopped working with no smell of gas, check the pressure gauge and the thermostat first, then call an engineer. Some Leeds firms work evenings and weekends, but out of hours call outs usually cost more."
+      ]
+    },
+    {
+      "h2": "Plumbing and heating jobs",
+      "p": [
+        "For leaks, taps and toilets, see our list of <a href=\"/trades/plumbers/\">plumbers in Leeds</a>. For a boiler that is cutting out or a radiator that will not heat, see <a href=\"/trades/gas-engineers/boiler-repair/\">boiler repair in Leeds</a>, and for a yearly check, see <a href=\"/trades/gas-engineers/boiler-service/\">boiler service in Leeds</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I check a gas engineer is registered?",
+      "a": "Ask to see their Gas Safe ID card, which shows their photo, licence number and the gas work they can do. You can check the number on the Gas Safe Register website or by phone."
+    },
+    {
+      "q": "How much does a boiler service cost in Leeds?",
+      "a": "Less.co.uk's October 2026 survey of 120 heating firms found a typical gas boiler service costs about £95, and about £90 for firms in Yorkshire. Checkatrade gives £80 to £120."
+    },
+    {
+      "q": "How often should a boiler be serviced?",
+      "a": "Once a year is the usual advice, and most manufacturer warranties need a yearly service. Landlords must also have a gas safety check every 12 months."
+    },
+    {
+      "q": "Is a gas engineer the same as a plumber?",
+      "a": "Not always. Only engineers on the Gas Safe Register can work on gas boilers and appliances. Many plumbers are also Gas Safe registered, but check before booking any gas work."
+    },
+    {
+      "q": "What should I do if I smell gas?",
+      "a": "Leave the property, do not use electrical switches or naked flames, and call the National Gas Emergency Service on 0800 111 999."
+    }
+  ]
+}

@@ -69,3 +69,20 @@ Checkatrade garden-maintenance-cost (table June 2026) https://www.checkatrade.co
 RSPB birds nests and nestboxes https://www.rspb.org.uk/birds-and-wildlife/birds-nests-and-nestboxes : main nesting season March to September; Wildlife and Countryside Act 1981 protects nests in use or being built.
 Big Yellow Leeds store page (read 23 Nov 2026): 14 days' notice on most rooms, unused days refunded; from £7.35/week for 5 sq ft (discounted); 50% off for up to 8 weeks.
 NeuronWriter week 7 scores (23 Nov 2026): leak detection 79, lock change 78, hedge cutting 76, asbestos garage roof removal 77, carpet fitters 83, washing machine repair 71, self storage 75, storage unit cost 74. Gutter cleaning cost and painter and decorator cost not scored: monthly analysis limit reached.
+
+## Week 8 (read 30 November 2026)
+Less.co.uk boiler-service-prices-2026 https://less.co.uk/blog/research/boiler-service-prices-2026 (survey 27 and 28 Oct 2026): median gas boiler service £95; Yorkshire £90; CP12 gas safety certificate £84; service plus CP12 £132.50; service plans about £10 a month; oil boiler service £157.
+Checkatrade 5-home-boiler-care-maintenance-tips (Updated 04/26) https://www.checkatrade.com/blog/planning-guides/5-home-boiler-care-maintenance-tips/ : annual service advice and typical service cost, used alongside Less.co.uk.
+Checkatrade boiler repair cost (Updated 10/26): figures used on the boiler repair job page.
+Checkatrade chimney-removal-cost (Updated 10/26) https://www.checkatrade.com/blog/cost-guides/chimney-removal-cost/ : chimney breast £1,750–£3,250, avg £2,500; non load bearing £400–£600; stack £260–£340 per metre, about £1,800; labour £220–£300 a day; making good £180; structural engineer £400; building control from £200 plus VAT; scaffold £660 a week; skip £75–£450; asbestos £175/m²; 5 to 8 days.
+MyJobQuote remove-chimney-breast https://www.myjobquote.co.uk/costs/remove-chimney-breast : average about £2,500; 1 to 4 days.
+Checkatrade cost-removing-roof-foam-insulation (Updated 07/26) https://www.checkatrade.com/blog/cost-guides/cost-removing-roof-foam-insulation/ : about £40/m²; 80m² about £3,200; open cell £50–£75/m²; closed cell £80–£100/m².
+MyJobQuote spray-foam-removal (dated 17 Sep 2026) https://www.myjobquote.co.uk/costs/spray-foam-removal : removal cost ranges used as a second source.
+Parliament written answer on spray foam and housing https://parallelparliament.co.uk/question/34020/insulation-housing ; Letter from Minister Rowley to BSR, 7 May 2024 https://assets.publishing.service.gov.uk/media/663b7aac8603389a07a6d275/Letter_from_Minister_Rowley_to_BSR__7_May_2024_.pdf
+Checkatrade internal door fitting cost and MyBuilder door fitting cost: figures used on the joiners internal doors job page.
+Checkatrade squirrel removal: £100–£300, average £200. Wildlife and Countryside Act: grey squirrels caught must not be released.
+MyBuilder house clearance cost: figures used on the hoarder house clearance page; Hoarding UK for support.
+HSE gassaferecord https://www.hse.gov.uk/gas/landlords/gassaferecord.htm : landlord gas safety check every 12 months; record kept and given to tenants.
+Gas emergency number 0800 111 999. The Gas Safe Register blocks automated lookups, so cards do not claim Gas Safe; the guide tells readers to check the ID card and the register.
+Which? Trusted Traders register: Mark Thompson (Leeds) Ltd verified, 81 reviews. BALI member directory: FirstLight Landscaping verified as an Accredited Contractor.
+Companies House checks (30 Nov 2026): Heatwise Plumbing Limited 08283284 active (2012); Mark Thompson (Leeds) Limited 04203847 active (2001); Leeds Signature Joinery 15990226 active (2024); Shire Joinery & Kitchens Ltd 14170969 active (2022); FirstLight Landscaping Limited 06348038 active (2007); RightScapes Ltd 11496464 active (2018); Insulation Installers Yorkshire Ltd 14292775 active (2022); LoftFix Ltd 16931888 active (2025). Websters Insulation Ltd rejected: dissolved April 2026.
