@@ -1,5 +1,5 @@
 ---
-title: "Spray Foam Insulation Removal Cost UK 2026: Prices per m²"
+title: "Spray Foam Insulation Removal Cost UK 2026: Spray Foam Removal Prices"
 h1: "Spray foam insulation removal cost in 2026"
 description: "How much spray foam insulation removal costs in 2026: prices per m², open and closed cell foam, a typical 3 bed house, extras, timescales and mortgage lenders."
 kicker: "Costs"
@@ -36,7 +36,7 @@ faqs:
 ---
 Spray foam is now one of the most common reasons a home survey or mortgage application runs into trouble. Removing it is specialist work, and the price depends mainly on the size of the roof and the type of foam. This guide sets out what spray foam removal costs in 2026, using two national cost guides.
 
-## How much does spray foam removal cost?
+## How much does spray foam insulation removal cost?
 
 | Job | Typical cost | Source |
 |---|---|---|
@@ -49,7 +49,7 @@ Spray foam is now one of the most common reasons a home survey or mortgage appli
 
 The two guides measure things slightly differently, so compare quotes on the same basis: the area in m², the type of foam and what is included.
 
-## Costs by surface
+## Spray foam removal costs by surface
 
 | Surface | Typical cost per m² | Source |
 |---|---|---|
@@ -61,7 +61,7 @@ The two guides measure things slightly differently, so compare quotes on the sam
 
 Checkatrade bases its £3,200 figure on two or three tradespeople working for about a week at £175 each per day. MyJobQuote also gives £175 a day per tradesperson and says most jobs need at least two people. Most removals take 1 to 3 days according to MyJobQuote, and larger or damaged roofs can take 5 days or more.
 
-## Extras to budget for
+## Extras to budget for: new insulation and roof repairs
 
 | Extra | Typical cost | Source |
 |---|---|---|
@@ -74,7 +74,15 @@ Checkatrade bases its £3,200 figure on two or three tradespeople working for ab
 
 Checkatrade warns that many homeowners find damaged timbers once the foam is off, so leave room in the budget for repairs, and for a structural survey afterwards.
 
-## Open cell or closed cell?
+## What affects the price
+
+- **Roof size:** most of the cost is per m², so a large roof or a big loft costs more
+- **Type of spray foam:** closed cell foam takes longer to remove than open cell
+- **Thickness of the foam** and how much of the roof space it covers
+- **Access:** a low or cramped loft slows the removal work
+- **Replacement insulation:** new loft insulation between the joists adds to the overall cost, as do any roof repairs found once the foam is off
+
+## Open cell or closed cell spray foam?
 
 Open cell foam is soft and lets moisture vapour pass through, so it is less likely to trap damp against the timbers and is quicker to remove. Closed cell foam is hard, bonds tightly to rafters and felt, and acts as a moisture barrier, which is why it costs more to remove and is more likely to cause problems with lenders.
 
@@ -84,9 +92,11 @@ Some lenders will not lend on a home with spray foam, and many surveyors mark it
 
 When you get quotes, ask whether the price includes photos of the work and a completion certificate, as Checkatrade notes that most lenders want evidence that a specialist has fully removed the foam.
 
-## Can I remove spray foam myself?
+## DIY or a spray foam removal specialist?
 
-It is not recommended. The foam bonds to the roof felt and timbers, and it is easy to damage tiles, membranes and wiring. A DIY job also gives you no certificate to show a lender or a buyer.
+DIY removal is not recommended. The foam bonds to the roof felt and each rafter, and it is easy to damage the roof, its membranes and the wiring in the loft. A DIY job also gives you no certificate to show a lender, a surveyor or a buyer.
+
+A professional spray foam removal specialist will check the type of spray foam, choose a removal method that suits the roof and remove foam without tearing the felt. Ask any homeowner who has had it done and the advice is the same: get photos before and after, and a completion certificate, so the lender can see the foam has gone and that nothing was left to trap moisture against the timbers.
 
 ## Finding a spray foam removal firm in Leeds
 

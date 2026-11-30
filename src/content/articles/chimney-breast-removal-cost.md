@@ -1,5 +1,5 @@
 ---
-title: "Chimney Breast Removal Cost UK 2026: Prices and Extras"
+title: "Chimney Breast Removal Cost UK 2026: Chimney Removal Prices and Extras"
 h1: "Chimney breast removal cost in 2026"
 description: "How much chimney breast removal costs in 2026: removing a breast and keeping the stack, stack removal, structural engineer, building control, making good and extras."
 kicker: "Costs"
@@ -57,11 +57,19 @@ Checkatrade's figures are plus VAT. MyJobQuote, based on quotes from tradespeopl
 
 Party wall costs are not in either guide. If the chimney is in a shared wall, as it often is in Leeds terraces and semis, you will usually need to serve notice on your neighbour under the Party Wall etc Act 1996. If they agree in writing there may be no fee, but if a surveyor is needed, that is an extra cost.
 
-## Breast only, stack only or both?
+## Removing a chimney breast, a chimney stack or both
 
 - **Breast only, stack kept:** the most common choice. The brickwork above must be supported, usually with a steel beam or gallows brackets designed by a structural engineer.
-- **Stack only:** taking the stack down and closing up the roof, often to avoid repairs. Checkatrade puts a typical stack removal project at about £1,800.
+- **Stack only:** removing a chimney stack above the roof and closing up the roof, often to avoid repairs. Checkatrade puts a typical stack removal project at about £1,800.
 - **Everything:** removing every breast and the stack costs the most, but leaves no structure to support.
+
+A partial removal, where you remove the breast on the ground floor and keep the breast and stack above, is the most common internal chimney breast job. If the chimney is shared with next door, only your side of the shared chimney can be removed, and what is left must still support your neighbour's flues.
+
+## Building regulations and planning permission
+
+Removing a chimney breast is structural work, so it needs building regulations approval under Part A of the building regulations, which covers structure. A structural engineer and building control usually work together: the engineer designs the support, and building control inspects it and issues the certificate, which Checkatrade puts at about £200 plus VAT. Keep the certificate, as a buyer's solicitor will ask for it when you sell.
+
+You do not usually need planning permission to remove a chimney breast inside a house, but you may need it to take down a chimney stack in a conservation area, and a listed building needs listed building consent for either. If the chimney breast is in a party wall, you will usually need to serve notice under the Party Wall etc Act 1996 before work starts.
 
 ## How long does it take?
 
@@ -73,6 +81,8 @@ MyJobQuote puts a chimney breast removal at 1 to 4 days. Checkatrade gives aroun
 - **Removing breasts on more than one floor**
 - **Taking the stack down**, which needs scaffolding and roof repairs
 - **Making good** walls, floors and ceilings, and moving radiators or sockets
+- **Taking out a fireplace** and hearth as well as the breast
+- **Waste removal**, if a skip or rubble bags are not in the quote
 - **Surprises in older houses**, such as asbestos or damp brickwork
 
 ## Finding a builder in Leeds
