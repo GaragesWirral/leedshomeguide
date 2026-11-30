@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Featured on Leeds Home Guide 2026">
+  <rect x="3" y="3" width="194" height="194" rx="26" fill="#fff" stroke="#006AFA" stroke-width="4"/>
+  <rect x="11" y="11" width="178" height="178" rx="20" fill="none" stroke="#CCE1FE" stroke-width="1.5"/>
+  <g transform="translate(79 24) scale(1.5)">
+    <path d="M4 12.5 14 4l10 8.5V24a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" fill="none" stroke="#006AFA" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="10.5" y="14" width="3" height="3" rx=".6" fill="#006AFA"/><rect x="14.5" y="14" width="3" height="3" rx=".6" fill="#006AFA"/>
+    <rect x="10.5" y="18" width="3" height="3" rx=".6" fill="#006AFA"/><rect x="14.5" y="18" width="3" height="3" rx=".6" fill="#006AFA"/>
+  </g>
+  <text x="100" y="88" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#64748B">FEATURED ON</text>
+  <text x="100" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-.4" fill="#00203F">Leeds Home</text>
+  <text x="100" y="141" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-.4" fill="#006AFA">Guide</text>
+  <rect x="58" y="153" width="84" height="24" rx="12" fill="#006AFA"/>
+  <text x="100" y="170" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#fff">2026</text>
+</svg>
