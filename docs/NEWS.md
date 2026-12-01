@@ -26,7 +26,14 @@ Run `git fetch --depth=1000 origin main` if the clone is shallow, then `npm run 
 - Building Safety Regulator and Gas Safe news
 
 ## Story ideas already spotted (not yet written)
-- Ofgem energy price cap for January to March 2027
-- Leeds affordable housing strategy 2026 to 2036
+- Leeds affordable housing strategy 2026 to 2036 (approved 11 March 2026, so only worth a story if there is a new milestone)
 - EPC reform and the Home Energy Model (new EPC format, delayed)
-- Renters' Rights Act: landlord ombudsman timing
+- Renters' Rights Act: landlord ombudsman timing (no date on GOV.UK pages read 1 December 2026)
+- Leeds initial budget proposals for 2027/28 and council tax (usually published in December; executive board pages would not load on 1 December 2026)
+- Household Energy Payment: Leeds discretionary fund rules (councils publish by mid February 2027)
+- Ofgem price cap for April to June 2027 (announced by 23 February 2027)
+- Debt Relief Scheme for energy debt (Ofgem to consult on design)
+- Gas standing charges to be removed from 2027 (government has asked Ofgem)
+- Brown bin restart date for spring 2027
+- Calverley River Bridge repairs (A6120 Horsforth to Rodley, footway works December and January, into 2028)
+- Rent increase challenges moving from the tribunal to the Valuation Office (no date yet)
