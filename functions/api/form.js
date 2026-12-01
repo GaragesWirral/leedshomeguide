@@ -4,7 +4,7 @@
 // Pages project settings, so it never appears in the site's HTML or in this repo.
 const SITE = 'https://leedshomeguide.co.uk';
 const FIELDS = {
-  listing: [['business', 'Business name', true], ['trade', 'Trade', true], ['name', 'Contact name', true], ['phone', 'Phone', true], ['email', 'Email', true], ['website', 'Website', false], ['area', 'Area of Leeds', true], ['message', 'Message', false]],
+  listing: [['name', 'Name', true], ['email', 'Email', true], ['message', 'Message', true]],
   contact: [['name', 'Name', true], ['email', 'Email', true], ['message', 'Message', true]],
 };
 const PAGES = { listing: '/get-listed/', contact: '/contact/' };
@@ -38,7 +38,7 @@ export async function onRequestPost({ request, env }) {
   if (links.length > 3) return respond(request, kind, false, 'Please remove some of the links from your message.');
   if (!env.FORM_TO) return respond(request, kind, false, 'Our form is not set up yet. Please email hello@leedshomeguide.co.uk.', 503);
 
-  const subject = kind === 'listing' ? `Listing request: ${data['Business name']} (${data['Trade']})` : `Contact form: ${data['Name']}`;
+  const subject = kind === 'listing' ? `Listing request: ${data['Name']}` : `Contact form: ${data['Name']}`;
   const payload = { _subject: subject, _template: 'table', _captcha: 'false', _replyto: get('email'), Form: kind === 'listing' ? 'Get listed' : 'Contact', ...data, Consent: 'Yes, ticked', Sent: new Date().toISOString() };
   let ok = false, why = '';
   try {
