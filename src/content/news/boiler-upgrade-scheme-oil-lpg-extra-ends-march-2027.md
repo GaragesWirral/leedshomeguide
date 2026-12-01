@@ -12,7 +12,12 @@ sources:
   - name: "GOV.UK: Apply for the Boiler Upgrade Scheme, what you can get (updated 30 October 2026)"
     url: "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get"
     read: "16 November 2026"
+  - name: "GOV.UK: Boiler Upgrade Scheme, approval to over allocate vouchers (5 November 2026)"
+    url: "https://www.gov.uk/government/publications/boiler-upgrade-scheme-approval-to-over-allocate-vouchers-november-2026/approval-to-over-allocate-vouchers-for-the-boiler-upgrade-scheme-november-2026"
+    read: "1 December 2026"
 ---
+
+**Update 1 December 2026:** on 5 November 2026 the government allowed Ofgem to issue vouchers worth up to £520 million in total this financial year, so that vouchers continue to be available. With gas prices rising from January, it may be a good time to price up a heat pump.
 
 The Boiler Upgrade Scheme helps homeowners in England and Wales replace a fossil fuel boiler with a low carbon heating system. The grant is paid to the installer and taken off your bill. The government updated the scheme page on 30 October 2026.
 

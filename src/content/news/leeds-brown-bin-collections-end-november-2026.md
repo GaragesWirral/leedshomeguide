@@ -17,6 +17,8 @@ sources:
     read: "16 November 2026"
 ---
 
+**Update 1 December 2026:** the last brown bin round finished on 28 November, so garden waste collections are now paused until spring. Christmas bin days are also changing: see our story on [Leeds Christmas bin collections](/news/leeds-christmas-bin-collections-2026/).
+
 Leeds City Council has confirmed that brown bin collections pause for the winter. The final round started on Monday 16 November 2026, and the last scheduled collection day is Saturday 28 November 2026. Collections start again in the spring, and the council has not yet given a restart date.
 
 ## When is my last brown bin collection?
