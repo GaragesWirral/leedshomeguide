@@ -737,8 +737,7 @@ main:has(.rel) + .site-footer,.rel + .site-footer{margin-top:0}
 .lf select{appearance:auto}
 .lf input:focus,.lf select:focus,.lf textarea:focus{outline:2px solid var(--hg);outline-offset:1px;border-color:var(--hg)}
 .lf-opt{font-weight:400;color:var(--grey)}
-.lf .lf-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400;color:var(--ink-2);line-height:1.45}
-.lf-consent input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--hg)}
+.lf .lf-note{margin:10px 0 0;font-size:.95rem;color:var(--ink-2)}
 .lf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .lf-err{margin:0;color:#B42318;background:#FEF3F2;border:1px solid #FECDCA;border-radius:10px;padding:10px 14px;font-size:.9375rem}
 .lf-btn{justify-self:start;min-height:48px}

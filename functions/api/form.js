@@ -33,13 +33,12 @@ export async function onRequestPost({ request, env }) {
     data[label] = v || '(not given)';
   }
   if (!EMAIL_RE.test(get('email'))) return respond(request, kind, false, 'Please check your email address.');
-  if (get('consent') !== 'yes') return respond(request, kind, false, 'Please tick the consent box so we can use your details.');
   const links = (data['Message'] || '').match(/https?:\/\//g) || [];
   if (links.length > 3) return respond(request, kind, false, 'Please remove some of the links from your message.');
   if (!env.FORM_TO) return respond(request, kind, false, 'Our form is not set up yet. Please email hello@leedshomeguide.co.uk.', 503);
 
   const subject = kind === 'listing' ? `Listing request: ${data['Name']}` : `Contact form: ${data['Name']}`;
-  const payload = { _subject: subject, _template: 'table', _captcha: 'false', _replyto: get('email'), Form: kind === 'listing' ? 'Get listed' : 'Contact', ...data, Consent: 'Yes, ticked', Sent: new Date().toISOString() };
+  const payload = { _subject: subject, _template: 'table', _captcha: 'false', _replyto: get('email'), Form: kind === 'listing' ? 'Get listed' : 'Contact', ...data, Sent: new Date().toISOString() };
   let ok = false, why = '';
   try {
     const r = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(env.FORM_TO)}`, {

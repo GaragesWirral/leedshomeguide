@@ -155,7 +155,7 @@ test('contact and privacy use the configured email, no personal details, no prev
   for (const [n, h] of [['contact', c], ['get-listed', gl]]) {
     assert.match(h, /<form[^>]+action="\/api\/form"[^>]+method="post"/, `form on ${n}`);
     assert.match(h, /name="company_fax"/, `honeypot on ${n}`);
-    assert.match(h, /name="consent"[^>]*required/, `consent box on ${n}`);
+    assert.doesNotMatch(h, /name="consent"/, `no consent box on ${n}`);
     assert.match(h, /class="lf-thanks"/, `thank-you state on ${n}`);
     assert.ok(!/coming soon/i.test(h), `coming soon on ${n}`);
     assert.ok(!/gmail|josephgough/i.test(h), `personal address in ${n}`);
