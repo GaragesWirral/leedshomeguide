@@ -160,7 +160,8 @@ test('contact and privacy use the configured email, no personal details, no prev
     assert.ok(!/coming soon/i.test(h), `coming soon on ${n}`);
     assert.ok(!/gmail|josephgough/i.test(h), `personal address in ${n}`);
   }
-  for (const f of ['business', 'trade', 'name', 'phone', 'email', 'website', 'area', 'message']) assert.match(gl, new RegExp(`name="${f}"`), `listing field ${f}`);
+  for (const f of ['name', 'email', 'message']) assert.match(gl, new RegExp(`name="${f}"[^>]*required`), `listing field ${f} required`);
+  for (const f of ['business', 'trade', 'phone', 'website', 'area']) assert.doesNotMatch(gl, new RegExp(`name="${f}"`), `listing form has no ${f} field`);
   assert.match(pr, /FormSubmit/);
   assert.match(pr, /<h2[^>]*>Who we are<\/h2>\s*<p>This website is run by Leeds Home Guide/);
 });

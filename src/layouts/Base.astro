@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { CONTACT_EMAIL } from '../site.config';
 interface Props { title: string; description: string; path: string; schema?: object[]; ogType?: string; noindex?: boolean }
 const { title, description, path, schema = [], ogType = 'website', noindex = false } = Astro.props;
 const PREVIEW = (process.env.PREVIEW ?? '1') === '1';
@@ -55,6 +56,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
         <div class="foot-about">
           <p class="logo foot-logo"><svg class="logo-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 12.5 14 4l10 8.5V24a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><rect x="10.5" y="14" width="3" height="3" rx=".6" fill="#fff"/><rect x="14.5" y="14" width="3" height="3" rx=".6" fill="#fff"/><rect x="10.5" y="18" width="3" height="3" rx=".6" fill="#fff"/><rect x="14.5" y="18" width="3" height="3" rx=".6" fill="#fff"/></svg><span>Leeds Home Guide</span></p>
           <p>Local Leeds trades and what jobs really cost.</p>
+          <p class="foot-email">Email us: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
         </div>
         <ul class="foot-links">
           <li><a href="/trades/">Find a trade</a></li>
