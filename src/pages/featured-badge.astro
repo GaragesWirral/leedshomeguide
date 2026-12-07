@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { CONTACT_EMAIL } from '../site.config';
-import { categories } from '../lib/data';
+import { categories, profileFor } from '../lib/data';
 // Hidden badge page for firms we list: not in the menu or the sitemap, noindex.
 // Link from outreach emails as /featured-badge/?firm=<domain> to preselect the firm.
 const SITE = 'https://leedshomeguide.co.uk';
 const IMG = `${SITE}/badges/featured-2026.png`;
 const LABEL = 'Featured on Leeds Home Guide 2026';
-const code = (slug: string) => `<a href="${SITE}/trades/${slug}/" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
+const code = (path: string) => `<a href="${SITE}${path}" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
 const first = categories[0];
 ---
 <Base title="Your Featured on Leeds Home Guide 2026 badge" description="The Featured on Leeds Home Guide 2026 badge for firms in our Leeds trade lists, with the code to add it to your website and help if you need it." path="/featured-badge/" noindex>
@@ -17,7 +17,7 @@ const first = categories[0];
       <img src="/badges/featured-2026.png" alt={LABEL} width="200" height="200" />
       <div>
         <h2>Featured on Leeds Home Guide 2026</h2>
-        <p>The badge links to the page your business appears on, so customers can see your listing.</p>
+        <p>The badge links to your listing on our site, so customers can see why you were picked.</p>
         <p class="meta"><a href="/badges/featured-2026.png" download>Download the image (PNG)</a></p>
       </div>
     </div>
@@ -26,12 +26,12 @@ const first = categories[0];
     <select id="badge-firm" class="badge-select">
       {categories.map((c) => (
         <optgroup label={c.name}>
-          {c.firms.map((f) => <option value={c.slug} data-domain={f.domain} selected={c === first && f === first.firms[0]}>{f.name}</option>)}
+          {c.firms.map((f) => <option value={profileFor(f.domain) ? `/firms/${profileFor(f.domain)!.slug}/` : `/trades/${c.slug}/`} data-domain={f.domain} selected={c === first && f === first.firms[0]}>{f.name}</option>)}
         </optgroup>
       ))}
     </select>
     <h2>2. Copy the code</h2>
-    <textarea id="badge-code" class="badge-code" readonly rows="5">{code(first.slug)}</textarea>
+    <textarea id="badge-code" class="badge-code" readonly rows="5">{code(profileFor(first.firms[0].domain) ? `/firms/${profileFor(first.firms[0].domain)!.slug}/` : `/trades/${first.slug}/`)}</textarea>
     <p><button type="button" class="btn" id="badge-copy">Copy code</button> <span id="badge-done" class="meta" aria-live="polite"></span></p>
     <h2>3. Paste it on your site</h2>
     <ul>
@@ -47,7 +47,7 @@ const first = categories[0];
     const sel = document.getElementById('badge-firm');
     const box = document.getElementById('badge-code');
     const done = document.getElementById('badge-done');
-    const make = (slug) => `<a href="${SITE}/trades/${slug}/" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
+    const make = (path) => `<a href="${SITE}${path}" target="_blank" title="${LABEL}"><img src="${IMG}" alt="${LABEL}" width="160" height="160" loading="lazy"></a>`;
     const want = new URLSearchParams(location.search).get('firm');
     if (want) { const o = [...sel.options].find((x) => x.dataset.domain === want.replace(/^www\./, '')); if (o) o.selected = true; }
     const upd = () => { box.value = make(sel.value); done.textContent = ''; };

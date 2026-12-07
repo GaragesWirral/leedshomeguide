@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Related from './Related.astro';
-import { UPDATED, CHECKED, telHref, type Category } from '../lib/data';
+import { UPDATED, CHECKED, telHref, profileFor, type Category } from '../lib/data';
 interface Props { c: Category }
 const { c } = Astro.props;
 const path = `/trades/${c.slug}/`;
@@ -79,6 +79,7 @@ const seoDesc = g.seo_desc || `${c.firms.length} ${c.name.toLowerCase()} firms t
             <div class="actions">
               {f.phone && <a class="btn" href={telHref(f.phone)}>Call {f.phone}</a>}
               <a class="firm-web" href={f.url} rel="noopener" target="_blank">Visit website</a>
+              {profileFor(f.domain) && <a class="firm-web" href={`/firms/${profileFor(f.domain)!.slug}/`}>See profile</a>}
             </div>
           </li>
         ))}

@@ -1,0 +1,31 @@
+{
+ "_readme": "Firm profile pages at /firms/<slug>/. Each entry must match a firm domain already in src/data/listings. The page pulls the firm's cards from every trade it is listed in. Optional: video (YouTube video id on the Leeds Home Guide channel), podcast ({url, embed}), email, facts (extra checked lines, each with where it came from), same_as (the firm's own social profiles), checked (date the firm's site was read), services (a cleaner service list; otherwise the cards' services are merged).",
+ "profiles": [
+  {
+   "slug": "yorkshire-asbestos-solutions",
+   "domain": "asbestosremoval-leeds.co.uk",
+   "checked": "7 December 2026",
+   "email": "info@asbestosremoval-leeds.co.uk",
+   "covers": "Leeds, Bradford, Wakefield, Huddersfield and Halifax",
+   "facts": [
+    "Says on its website that it is HSE licensed and insured",
+    "Promises a same day response on every enquiry, says its website",
+    "Free quotes, says its website",
+    "Does homes and commercial buildings"
+   ],
+   "same_as": [
+    "https://www.youtube.com/@asbestosremovalleeds",
+    "https://www.instagram.com/asbestosremovalleeds/",
+    "https://www.facebook.com/profile.php?id=61581316111235"
+   ],
+   "summary": "Yorkshire Asbestos Solutions is a Leeds asbestos company based in Bramley. We list it in three of our Leeds trade lists: asbestos removal, asbestos surveys and garage removal. It is one of the few firms we found that can survey a building, test the samples and then remove the asbestos itself, including the asbestos cement roofs and sheets on many older Leeds garages.",
+   "services": [
+    "Asbestos removal for homes and commercial buildings",
+    "Asbestos surveys, sampling and testing",
+    "Asbestos garage removal and garage roofs",
+    "Encapsulation (sealing asbestos in place)",
+    "Emergency asbestos removal"
+   ]
+  }
+ ]
+}
