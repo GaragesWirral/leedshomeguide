@@ -50,6 +50,11 @@ for (const j of jobs) {
   if (!slugOf[j.trade]) continue;
   out[`/trades/${slugOf[j.trade]}/${j.slug}/`] = changed('src/data/jobs.json', json((d) => d.jobs.find((x) => x.trade === j.trade && x.slug === j.slug)));
 }
+const profiles = JSON.parse(readFileSync('src/data/profiles.json', 'utf8')).profiles;
+for (const pr of profiles) {
+  const inLists = listingKeys.filter((k) => JSON.parse(readFileSync(`src/data/listings/${k}.json`, 'utf8')).firms.some((f) => f.domain === pr.domain));
+  out[`/firms/${pr.slug}/`] = max(changed('src/data/profiles.json', json((d) => d.profiles.find((x) => x.slug === pr.slug))), ...inLists.map((k) => out[`/trades/${slugOf[k]}/`]));
+}
 const arts = readdirSync('src/content/articles').filter((f) => f.endsWith('.md'));
 for (const f of arts) out[`/guides/${f.slice(0, -3)}/`] = changed(`src/content/articles/${f}`);
 const news = readdirSync('src/content/news').filter((f) => f.endsWith('.md'));
