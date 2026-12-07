@@ -63,3 +63,6 @@ export const iconFor = (k: string) => icons[k] || genericIcon;
 export const UPDATED = 'November 2026';
 export const CHECKED = '9 November 2026';
 export const telHref = (p: string) => 'tel:' + p.replace(/[^0-9+]/g, '').replace(/^0/, '+44');
+import profilesData from '../data/profiles.json';
+export const profiles = profilesData.profiles as { slug: string; domain: string }[];
+export const profileFor = (domain: string) => profiles.find((p) => p.domain === domain);

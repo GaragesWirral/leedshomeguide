@@ -1,0 +1,139 @@
+---
+import Base from '../../layouts/Base.astro';
+import profilesData from '../../data/profiles.json';
+import { categories, telHref, type Category, type Firm } from '../../lib/data';
+type Profile = { slug: string; domain: string; checked?: string; email?: string; covers?: string; facts?: string[]; same_as?: string[]; summary: string; services?: string[]; video?: string; podcast?: { url: string; embed?: string } };
+export function getStaticPaths() {
+  return (profilesData.profiles as Profile[]).map((p) => {
+    const lists = categories.filter((c) => c.firms.some((f) => f.domain === p.domain));
+    if (!lists.length) throw new Error(`profile ${p.slug}: ${p.domain} is not in any listing`);
+    return { params: { slug: p.slug }, props: { p, lists } };
+  });
+}
+const { p, lists } = Astro.props as { p: Profile; lists: Category[] };
+const firm = lists[0].firms.find((f) => f.domain === p.domain) as Firm;
+const cards = lists.map((c) => ({ c, f: c.firms.find((f) => f.domain === p.domain) as Firm }));
+const services = p.services || [...new Set(cards.flatMap(({ f }) => f.services))];
+const SITE = 'https://leedshomeguide.co.uk';
+const path = `/firms/${p.slug}/`;
+const url = `${SITE}${path}`;
+const YEAR = 2026;
+const pickName = `Leeds Home Guide pick ${YEAR}`;
+const tradeNames = lists.map((c) => c.name.toLowerCase());
+const joinList = (a: string[]) => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
+const title = `${firm.name}: ${pickName} for ${joinList(lists.map((c) => c.name))} in Leeds`;
+const desc = `${firm.name} in ${firm.area.split('·')[0].trim()} is a ${pickName} for ${joinList(tradeNames)} in Leeds. What it does, the facts we checked, and how to contact it.`;
+const BADGE_IMG = `${SITE}/badges/featured-2026.png`;
+const badgeCode = `<a href="${url}" target="_blank" title="${firm.name}: ${pickName}"><img src="${BADGE_IMG}" alt="Featured on Leeds Home Guide ${YEAR}" width="160" height="160" loading="lazy"></a>`;
+const faqs = [
+  { q: `What does ${firm.name} do?`, a: `${firm.name} offers ${joinList(services.map((s) => s.toLowerCase()))}${p.covers ? `, and covers ${p.covers}` : ''}.` },
+  { q: `Where is ${firm.name} based?`, a: `${firm.area.split('·')[0].trim()}, Leeds.${p.covers ? ` It covers ${p.covers}.` : ''}` },
+  { q: `How do I contact ${firm.name}?`, a: `Call ${firm.phone}${p.email ? ` or email ${p.email}` : ''}, or use the contact details on ${firm.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}.` },
+  { q: `Why is ${firm.name} a ${pickName}?`, a: `We pick up to 3 firms per trade in Leeds on published criteria, and ${firm.name} is in our lists for ${joinList(tradeNames)}. Our picks are editorial. Firms cannot pay to be picked.` },
+];
+const schema: object[] = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: lists[0].name, item: `${SITE}/trades/${lists[0].slug}/` },
+    { '@type': 'ListItem', position: 3, name: firm.name, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${url}#business`, name: firm.name, url: firm.url, telephone: firm.phone,
+    ...(p.email ? { email: p.email } : {}), ...(firm.logo ? { logo: `${SITE}${firm.logo}`, image: `${SITE}${firm.logo}` } : {}),
+    address: { '@type': 'PostalAddress', addressLocality: 'Leeds', addressRegion: 'West Yorkshire', addressCountry: 'GB' },
+    areaServed: (p.covers || 'Leeds').split(/, | and /).map((n) => ({ '@type': 'City', name: n })),
+    knowsAbout: services, ...(p.same_as?.length ? { sameAs: p.same_as } : {}),
+    award: `${pickName}: ${joinList(lists.map((c) => c.name))} in Leeds` },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: title, description: desc, about: { '@id': `${url}#business` },
+    publisher: { '@type': 'Organization', name: 'Leeds Home Guide', url: `${SITE}/` } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+if (p.video) schema.push({ '@context': 'https://schema.org', '@type': 'VideoObject', name: `${firm.name}: ${pickName}`, description: desc, thumbnailUrl: `https://i.ytimg.com/vi/${p.video}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${p.video}`, contentUrl: `https://www.youtube.com/watch?v=${p.video}`, uploadDate: '2026-12-07' });
+---
+<Base title={`${firm.name}: ${pickName} | Leeds Home Guide`} description={desc} path={path} schema={schema}>
+  <section class="page-head">
+    <div class="wrap narrow">
+      <p class="crumbs"><a href="/">Home</a> › <a href={`/trades/${lists[0].slug}/`}>{lists[0].name}</a> › {firm.name}</p>
+      <div class="firm-head prof-head">
+        {firm.logo
+          ? <span class={`firm-logo${firm.logo_bg === 'dark' ? ' on-dark' : ''}`}><img src={firm.logo} alt={`${firm.name} logo`} width="64" height="64" /></span>
+          : <span class="avatar" aria-hidden="true">{firm.name.slice(0, 1)}</span>}
+        <div>
+          <p class="eyebrow">{pickName}</p>
+          <h1>{firm.name}</h1>
+        </div>
+      </div>
+      <p class="lede">A {pickName} for {joinList(tradeNames)} in Leeds.</p>
+      {p.checked && <p class="meta">Details checked {p.checked}</p>}
+    </div>
+  </section>
+  <article class="wrap narrow prose firm-profile">
+    <div class="actions prof-actions">
+      <a class="btn" href={telHref(firm.phone)}>Call {firm.phone}</a>
+      <a class="firm-web" href={firm.url} rel="noopener" target="_blank">Visit website</a>
+    </div>
+
+    <h2>Facts in brief</h2>
+    <dl class="facts">
+      <dt>Business</dt><dd>{firm.name}</dd>
+      <dt>Based in</dt><dd>{firm.area.split('·')[0].trim()}, Leeds</dd>
+      {p.covers && (<><dt>Covers</dt><dd>{p.covers}</dd></>)}
+      <dt>Phone</dt><dd><a href={telHref(firm.phone)}>{firm.phone}</a></dd>
+      {p.email && (<><dt>Email</dt><dd><a href={`mailto:${p.email}`}>{p.email}</a></dd></>)}
+      <dt>Website</dt><dd><a href={firm.url} rel="noopener" target="_blank">{firm.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a></dd>
+      <dt>Picked for</dt><dd>{lists.map((c, i) => (<>{i > 0 && ', '}<a href={`/trades/${c.slug}/#${firm.domain.replace(/\./g, '-')}`}>{c.name}</a></>))}</dd>
+      <dt>Recognition</dt><dd>{pickName}</dd>
+    </dl>
+
+    <h2>About {firm.name}</h2>
+    <p>{p.summary}</p>
+    {p.facts && p.facts.length > 0 && <ul class="ticks">{p.facts.map((t) => <li>{t}</li>)}</ul>}
+
+    <h2>Why we picked {firm.name}</h2>
+    {cards.map(({ c, f }) => (
+      <>
+        <h3><a href={`/trades/${c.slug}/`}>{c.name} in Leeds</a></h3>
+        <p>{f.why}</p>
+        <p class="svc-line">{f.services.join(', ')}</p>
+      </>
+    ))}
+
+    <h2>Services</h2>
+    <ul>{services.map((s) => <li>{s}</li>)}</ul>
+
+    {p.video && (
+      <>
+        <h2>The {firm.name} video</h2>
+        <div class="video-wrap"><iframe src={`https://www.youtube-nocookie.com/embed/${p.video}`} title={`${firm.name}: ${pickName}`} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      </>
+    )}
+    {p.podcast && (
+      <>
+        <h2>The {firm.name} podcast episode</h2>
+        {p.podcast.embed
+          ? <div class="pod-wrap"><iframe src={p.podcast.embed} title={`${firm.name} podcast episode`} loading="lazy" height="180" width="100%"></iframe></div>
+          : null}
+        <p><a href={p.podcast.url} rel="noopener" target="_blank">Listen to the episode</a></p>
+      </>
+    )}
+
+    {p.same_as && p.same_as.length > 0 && (
+      <>
+        <h2>{firm.name} online</h2>
+        <ul>{p.same_as.map((s) => <li><a href={s} rel="noopener" target="_blank">{s.includes('youtube') ? 'YouTube' : s.includes('instagram') ? 'Instagram' : s.includes('facebook') ? 'Facebook' : s}</a></li>)}</ul>
+      </>
+    )}
+
+    <h2>How we pick</h2>
+    <p>We list up to 3 firms per trade in Leeds. Each firm must be based in or regularly work in Leeds, and we check what we can on Companies House, the trade scheme's own register and the firm's own website. Where a line above says "says its website", that is the firm's own claim. Our picks are editorial opinion, not a certification, and firms cannot pay to be picked. <a href="/how-we-choose/">Read our full method</a>.</p>
+
+    <section class="faq"><h2>Questions people ask</h2>{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
+
+    <h2>Display the recognition</h2>
+    <div class="badge-show">
+      <img src="/badges/featured-2026.png" alt={`Featured on Leeds Home Guide ${YEAR}`} width="120" height="120" />
+      <div>
+        <p>{firm.name} can show this badge on its website. It links back to this page.</p>
+        <textarea class="badge-code" readonly rows="4">{badgeCode}</textarea>
+      </div>
+    </div>
+  </article>
+</Base>
