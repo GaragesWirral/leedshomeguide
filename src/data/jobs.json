@@ -1,5 +1,5 @@
 {
- "_readme": "Job pages inside a trade, e.g. emergency plumber. Each entry builds /trades/<trade slug>/<slug>/ and is linked from the trade page's related links. Fields: trade (listing key, e.g. plumbers), slug, name, title, description, h1, intro, sections [{h2, p: [..]}], faqs [{q, a}].",
+ "_readme": "Job pages inside a trade, e.g. emergency plumber. Each entry builds /trades/<trade slug>/<slug>/ and is linked from the trade page's related links. Fields: trade (listing key, e.g. plumbers), slug, name, title, description, h1, intro, sections [{h2, p: [..]}], faqs [{q, a}]. Optional: firms_note (a line shown above the firm list), hide_firms (true hides the firm list when the trade's firms do not do this job).",
  "jobs": [
   {
    "trade": "locksmiths",
@@ -2491,6 +2491,485 @@
     {
      "q": "Can I remove a chimney breast myself?",
      "a": "It is not recommended. The structure above must be supported correctly, and the work needs a structural engineer's design and building control sign off."
+    }
+   ]
+  },
+  {
+   "trade": "tree-surgeons",
+   "slug": "tree-removal",
+   "name": "Tree removal and felling",
+   "title": "Tree Removal Leeds: Felling Costs, TPOs and Stump Grinding (2026)",
+   "description": "Tree removal in Leeds: what tree felling costs in 2026, Tree Preservation Orders and conservation areas, stump grinding and how to choose a tree surgeon.",
+   "h1": "Tree removal in Leeds: felling, costs and the rules",
+   "intro": "A tree that is dead, diseased, too close to the house or simply too big for the garden. Here is what tree removal costs in Leeds in 2026, the permission you may need first, and what happens to the stump.",
+   "sections": [
+    {
+     "h2": "How much does tree removal cost?",
+     "p": [
+      "Checkatrade's May 2026 guide gives an average of £1,190 to £1,720 to remove a tree up to 50 feet tall. MyBuilder gives £150 to £500 for a small tree, £500 to £1,500 for a medium tree, £1,500 to £3,000 for a large tree and £2,500 to £4,200 for an extra large one. Garden waste removal is £100 to £800 in both guides if it is not included."
+     ]
+    },
+    {
+     "h2": "Check for a Tree Preservation Order first",
+     "p": [
+      "Many Leeds trees are protected by a Tree Preservation Order (TPO). You need consent from Leeds City Council before felling or cutting back a TPO tree, and you must give the council six weeks' notice before most work on a tree in a conservation area. Felling a protected tree without consent can lead to a fine, so check before any work starts."
+     ]
+    },
+    {
+     "h2": "Felling or sectional dismantling?",
+     "p": [
+      "In open space a tree can be felled in one piece. In most Leeds gardens there is not enough room, so the tree surgeon climbs and takes the tree down in sections, lowering heavy limbs on ropes. This takes longer and costs more, but protects houses, fences and greenhouses."
+     ]
+    },
+    {
+     "h2": "Stump grinding",
+     "p": [
+      "Removing the tree usually leaves a stump. A stump grinder chews it down below ground level so you can turf or plant over it. MyBuilder gives £70 to £600 for stump grinding depending on size, and some firms include it in the felling price."
+     ]
+    },
+    {
+     "h2": "Ash dieback and dangerous trees",
+     "p": [
+      "Ash dieback is killing many ash trees across Yorkshire, and dead ash becomes brittle quickly. If a tree has dead branches, fungus at the base or a lean that has got worse, ask a tree surgeon to look at it before it fails. For a written assessment, some firms offer a tree survey, which Checkatrade puts at £300 to £420."
+     ]
+    },
+    {
+     "h2": "Choosing a tree surgeon",
+     "p": [
+      "Ask for NPTC or Lantra chainsaw certificates, public liability insurance and a written quote that says what happens to the wood and the stump. See our list of <a href=\"/trades/tree-surgeons/\">tree surgeons in Leeds</a>, and for hedges and smaller garden jobs, <a href=\"/trades/gardeners/\">gardeners in Leeds</a>."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "How much does it cost to remove a tree in Leeds?",
+     "a": "Checkatrade's May 2026 guide gives an average of £1,190 to £1,720 for a tree up to 50 feet tall. MyBuilder gives £150 to £500 for a small tree and up to £4,200 for an extra large one."
+    },
+    {
+     "q": "Do I need permission to fell a tree?",
+     "a": "You need consent from Leeds City Council for a tree with a Tree Preservation Order, and six weeks' notice for most trees in a conservation area. Large amounts of felling may also need a felling licence from the Forestry Commission."
+    },
+    {
+     "q": "Can I cut down a tree on my neighbour's side?",
+     "a": "No. You can usually cut back branches that hang over your boundary, unless the tree is protected, but the tree and the cut wood belong to your neighbour. Talk to them first."
+    },
+    {
+     "q": "Is stump grinding included?",
+     "a": "Not always. Ask whether the quote includes grinding the stump, as it is often priced separately."
+    }
+   ]
+  },
+  {
+   "trade": "flooring-fitters",
+   "slug": "laminate-flooring",
+   "name": "Laminate and LVT flooring",
+   "title": "Laminate Flooring Leeds: Fitting Costs, LVT and What to Ask (2026)",
+   "description": "Laminate flooring in Leeds: 2026 fitting costs per m², laminate or LVT, underlay and subfloor prep, how long it takes and what to ask a flooring fitter.",
+   "h1": "Laminate flooring in Leeds: fitting laminate and LVT",
+   "intro": "A hard wearing new floor for a lounge, hall or kitchen without the price of real wood. Here is what laminate and LVT flooring cost to fit in Leeds in 2026, how to choose between them and what a good fitter should include.",
+   "sections": [
+    {
+     "h2": "How much does laminate flooring cost to fit?",
+     "p": [
+      "MyJobQuote's 2026 guide gives £12 to £25 per m² for the labour to lay straight plank laminate, and £17 to £60 per m² supplied and fitted. Herringbone laminate takes longer, at £20 to £35 per m² for labour or £45 to £70 per m² supplied and fitted. MyJobQuote puts the average laminate job at about £1,200."
+     ]
+    },
+    {
+     "h2": "Laminate or LVT?",
+     "ul": [
+      "Laminate is a printed image on a fibreboard core, so it is cheaper but can swell if water sits on it",
+      "LVT (luxury vinyl tile) is a vinyl plank or tile that is waterproof, quieter and warmer underfoot",
+      "LVT suits kitchens, bathrooms and utility rooms, while laminate suits lounges, halls and bedrooms",
+      "Both come in click together planks that can float over a good subfloor"
+     ]
+    },
+    {
+     "h2": "Underlay and subfloor prep",
+     "p": [
+      "Laminate needs an underlay to cushion the boards and cut noise, and a damp proof layer over concrete. Old floorboards may need overboarding with plywood, and uneven concrete may need levelling compound. These can add a lot to the bill, so ask for them to be priced separately."
+     ]
+    },
+    {
+     "h2": "How long does it take?",
+     "p": [
+      "MyJobQuote says a typical laminate job takes around 2 days. A single room can often be laid in a day once the old floor is up and the subfloor is ready. Leave the packs in the room for a day or two first so the boards settle."
+     ]
+    },
+    {
+     "h2": "Finishing touches",
+     "ul": [
+      "Skirting removed and refitted, or scotia beading added at the edges",
+      "Threshold strips at doorways",
+      "Doors trimmed to clear the new floor, see <a href=\"/trades/joiners/internal-doors/\">internal door fitting</a>",
+      "Old flooring taken away"
+     ]
+    },
+    {
+     "h2": "Finding a flooring fitter in Leeds",
+     "p": [
+      "See our list of <a href=\"/trades/flooring-fitters/\">flooring fitters in Leeds</a>. For carpets on stairs and bedrooms, see <a href=\"/trades/carpet-fitters/\">carpet fitters in Leeds</a>."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "How much does it cost to lay laminate flooring in Leeds?",
+     "a": "MyJobQuote's 2026 guide gives £12 to £25 per m² for labour on straight plank laminate, or £17 to £60 per m² supplied and fitted."
+    },
+    {
+     "q": "Is LVT better than laminate?",
+     "a": "LVT is waterproof and warmer underfoot, so it is better for kitchens and bathrooms. Laminate is usually cheaper and works well in dry rooms."
+    },
+    {
+     "q": "Can laminate go in a bathroom?",
+     "a": "Only water resistant laminate, and even then standing water can damage it. LVT is usually a safer choice for bathrooms."
+    },
+    {
+     "q": "Do I need to remove skirting boards?",
+     "a": "Not always. Fitters either take the skirting off and refit it over the floor, or leave it and add beading along the edge. Ask which they will do."
+    }
+   ]
+  },
+  {
+   "trade": "flooring-fitters",
+   "slug": "floor-sanding",
+   "name": "Wood flooring and floor sanding",
+   "title": "Floor Sanding Leeds: Sanding Costs and Wood Floor Restoration (2026)",
+   "description": "Floor sanding in Leeds: 2026 costs per m² to sand and refinish wood floors, lacquer, oil or stain, gap filling, how long it takes and what to ask.",
+   "h1": "Floor sanding in Leeds: restoring wood floors",
+   "intro": "Old pine floorboards under the carpet, or a wood floor that has gone grey and scratched. Sanding takes it back to bare wood and a new finish. Here is what floor sanding costs in Leeds in 2026 and what to ask before you book.",
+   "firms_note": "The firms below fit wood floors. Huscroft Flooring also sands and restores existing wood floors; ask the others whether they do.",
+   "sections": [
+    {
+     "h2": "How much does floor sanding cost?",
+     "p": [
+      "MyBuilder's 2026 guide gives £15 to £20 per m² for sanding only, or £25 to £35 per m² with the finish applied. For a typical living room or bedroom of 15 to 20 m², MyBuilder puts sanding and staining at about £500 to £1,200 in total. MyJobQuote gives prices from about £12 per m² for sanding only, and around £15 per m² with three coats of clear lacquer."
+     ]
+    },
+    {
+     "h2": "Lacquer, oil or stain?",
+     "ul": [
+      "Lacquer gives the hardest wearing finish, in matt, satin or gloss",
+      "Hardwax oil soaks into the wood for a natural look and is easy to patch up later",
+      "Stain changes the colour before the top coat, and costs extra",
+      "MyJobQuote gives about £4 per m² for each extra coat of lacquer, oil or stain"
+     ]
+    },
+    {
+     "h2": "Gaps between floorboards",
+     "p": [
+      "Victorian and Edwardian houses in Leeds often have pine boards with gaps that let draughts in. Small gaps can be filled with sawdust and resin, which MyJobQuote puts at around £4 per m², while wider gaps are filled with thin strips of wood, at around £10 per m²."
+     ]
+    },
+    {
+     "h2": "How long does it take?",
+     "p": [
+      "A single room can often be sanded and given its first coats in a day, but each coat of lacquer or oil needs time to dry. Expect to keep off the floor for a day or two, and to wait longer before putting rugs and heavy furniture back."
+     ]
+    },
+    {
+     "h2": "Can every floor be sanded?",
+     "p": [
+      "Solid wood floors can be sanded many times. Engineered wood can only be sanded if the top layer of real wood is thick enough. Laminate cannot be sanded at all. A specialist will check before quoting. For a new wood floor instead, see our list of <a href=\"/trades/flooring-fitters/\">flooring fitters in Leeds</a>."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "How much does floor sanding cost in Leeds?",
+     "a": "MyBuilder's 2026 guide gives £15 to £20 per m² for sanding only, or £25 to £35 per m² including the finish. A typical room of 15 to 20 m² is about £500 to £1,200."
+    },
+    {
+     "q": "Is floor sanding messy?",
+     "a": "Modern sanders have dust bags or extraction, which cuts most of the dust, but some fine dust is normal. Ask whether the firm uses dust extraction."
+    },
+    {
+     "q": "Can engineered wood be sanded?",
+     "a": "Usually once or twice, if the real wood top layer is thick enough. Laminate cannot be sanded."
+    },
+    {
+     "q": "How long before I can walk on a sanded floor?",
+     "a": "Usually a few hours after the last coat in socks, but leave furniture and rugs off for longer, as the finish takes several days to harden fully."
+    }
+   ]
+  },
+  {
+   "trade": "landscapers",
+   "slug": "garden-design",
+   "name": "Garden design",
+   "title": "Garden Design Leeds: Designer Fees, Plans and Costs (2026)",
+   "description": "Garden design in Leeds: 2026 garden designer fees, what a design plan includes, design and build or design only, and what to ask before you start.",
+   "h1": "Garden design in Leeds: plans, fees and building it",
+   "intro": "A garden that needs rethinking from the ground up, a new build plot or a sloping garden that is hard to use. Here is what garden design costs in Leeds in 2026, what you get for the fee and how the design turns into a finished garden.",
+   "sections": [
+    {
+     "h2": "How much does a garden designer cost?",
+     "p": [
+      "MyJobQuote's September 2026 guide puts the average cost of garden design in the UK at about £1,950, and says a design usually takes 1 to 4 weeks. MyBuilder gives £30 to £80 per m² for a basic design plan, and £80 to £150 per m² for a detailed planting and layout plan. The building work itself is extra."
+     ]
+    },
+    {
+     "h2": "What a garden design includes",
+     "ul": [
+      "A site visit and survey of levels, soil, light and drainage",
+      "A layout plan showing patios, paths, lawns, walls and planting areas",
+      "A planting plan with the plants and where they go",
+      "Drawings detailed enough for a landscaper to price and build from"
+     ]
+    },
+    {
+     "h2": "Design only or design and build?",
+     "p": [
+      "A garden designer can hand you plans to take to any landscaper, or a design and build firm can design the garden and then build it. Design and build is simpler and the design fee is often taken off the build price. Design only lets you get several quotes on the same plan. See our list of <a href=\"/trades/landscapers/\">landscapers in Leeds</a>."
+     ]
+    },
+    {
+     "h2": "Designing for Leeds gardens",
+     "p": [
+      "Many Leeds gardens are on heavy clay, on slopes or in the shade of terraces. A good design deals with drainage, levels and light first, then the look. For a sloping garden, retaining walls and steps can be the biggest cost, so ask for them to be priced early."
+     ]
+    },
+    {
+     "h2": "Trees, boundaries and planning",
+     "p": [
+      "Most garden work does not need planning permission, but fences or walls over 2 metres, or over 1 metre next to a road, usually do. Check whether any trees are protected before the design removes them, and use a <a href=\"/trades/tree-surgeons/\">tree surgeon in Leeds</a> for large trees."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "How much does garden design cost in Leeds?",
+     "a": "MyJobQuote's September 2026 guide puts the average at about £1,950. MyBuilder gives £30 to £80 per m² for a basic design plan and £80 to £150 per m² for a detailed plan."
+    },
+    {
+     "q": "How long does a garden design take?",
+     "a": "MyJobQuote says 1 to 4 weeks for the design. Building the garden then takes days to weeks depending on the size."
+    },
+    {
+     "q": "Is a garden designer worth it?",
+     "a": "For a full garden or a difficult plot, usually yes. A design fixes levels, drainage and materials before work starts, which helps avoid costly changes later."
+    },
+    {
+     "q": "When is the best time to design a garden?",
+     "a": "Autumn and winter, so the design is ready to build in spring, when landscapers are busiest."
+    }
+   ]
+  },
+  {
+   "trade": "rubbish-removal",
+   "slug": "probate-house-clearance",
+   "name": "Probate house clearance",
+   "title": "Probate House Clearance Leeds: Clearing a Loved One's Home (2026)",
+   "description": "Probate house clearance in Leeds: how clearing a house after a death works, executors and probate, what it costs in 2026 and what to ask a clearance firm.",
+   "h1": "Probate house clearance in Leeds",
+   "intro": "Clearing the home of someone who has died is hard work at a hard time. Here is how a probate house clearance works in Leeds, what executors should know first, what it costs in 2026 and what to ask a clearance firm.",
+   "sections": [
+    {
+     "h2": "Before anything is cleared",
+     "ul": [
+      "Check the will and who the executors are, as only they should agree what is removed",
+      "Search for papers such as bank statements, pensions, insurance and the deeds",
+      "Set aside items left to people in the will and anything of sentimental value",
+      "Get valuables valued before they are sold or given away, as the value may count for probate and inheritance tax",
+      "Tell the home insurer the property is empty, as cover can change"
+     ]
+    },
+    {
+     "h2": "How a probate clearance works",
+     "p": [
+      "A clearance firm visits first to see the property and agree what stays. Items are then sorted into keep, sell, donate, recycle and dispose, and the firm takes the rest away to licensed sites with paperwork. Many firms can leave the house swept or cleaned, ready to sell or hand back to a landlord."
+     ]
+    },
+    {
+     "h2": "What does a house clearance cost?",
+     "p": [
+      "Checkatrade's June 2026 guide gives starting prices of £175 for a quarter van load, rising to £595 for a full van. MyBuilder puts a 3 bed house at £500 to £1,200, and £800 to £1,500 or more for a 4 bed. Some firms take valuable items off the price. See our <a href=\"/guides/house-clearance-cost/\">house clearance cost guide</a>."
+     ]
+    },
+    {
+     "h2": "Selling, donating and recycling",
+     "p": [
+      "Furniture and household items in good condition can often go to charity shops or be sold. Ask the firm how much it reuses or recycles, and whether anything sold is taken off the bill. Electrical items, mattresses and paint usually need separate disposal."
+     ]
+    },
+    {
+     "h2": "Council and rented homes",
+     "p": [
+      "If the person rented their home, the landlord or council may set a date for the keys to be returned. Tell the landlord early and ask how long you have, as rent may still be due until the property is cleared and handed back."
+     ]
+    },
+    {
+     "h2": "Finding a clearance firm in Leeds",
+     "p": [
+      "Ask for a waste carrier licence, a waste transfer note and a written quote after a visit. See our list of <a href=\"/trades/rubbish-removal/\">rubbish removal and house clearance firms in Leeds</a>, and for very full homes, <a href=\"/trades/rubbish-removal/hoarder-house-clearance/\">hoarder house clearance</a>."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Do I need probate before clearing a house?",
+     "a": "Not always, but executors should check with the solicitor first. Valuable items may need valuing for probate, and nothing should be sold or given away until the executors agree."
+    },
+    {
+     "q": "How much does a probate house clearance cost in Leeds?",
+     "a": "MyBuilder puts a 3 bed house at £500 to £1,200 and a 4 bed at £800 to £1,500 or more. Checkatrade gives £175 for a quarter van load up to £595 for a full van."
+    },
+    {
+     "q": "Can the clearance firm buy items from the house?",
+     "a": "Some do, and take the value off the bill. Get valuable items valued separately first so you know what they are worth."
+    },
+    {
+     "q": "How long does a house clearance take?",
+     "a": "A small flat can be cleared in a day. A full house usually takes one to three days, longer if items are being sorted carefully."
+    }
+   ]
+  },
+  {
+   "trade": "cleaners",
+   "slug": "trauma-cleaning",
+   "name": "Trauma and biohazard cleaning",
+   "title": "Trauma Cleaning Leeds: Biohazard and After Death Cleaning (2026)",
+   "description": "Trauma cleaning in Leeds: what biohazard and after death cleaning involves, who arranges it, insurance, hazardous waste and how to choose a specialist.",
+   "h1": "Trauma and biohazard cleaning in Leeds",
+   "intro": "After a death, a serious accident or a crime in a home, the clean up needs specialists, not a normal cleaner. Here is what trauma and biohazard cleaning involves in Leeds, who usually arranges it and what to check before you book.",
+   "hide_firms": true,
+   "sections": [
+    {
+     "h2": "What is trauma cleaning?",
+     "p": [
+      "Trauma cleaning is the specialist cleaning of homes and other places after events that leave blood, bodily fluids or other biological hazards behind, such as an unattended death, a serious injury or a crime. It is also called biohazard, crime scene or after death cleaning. The aim is to make the property safe to live in again."
+     ]
+    },
+    {
+     "h2": "Why it needs a specialist",
+     "ul": [
+      "Blood and bodily fluids can carry infections, so cleaners need protective equipment and training",
+      "Contaminated items such as carpets, mattresses and furniture often have to be removed",
+      "Clinical waste must go to a licensed carrier and disposal site with paperwork",
+      "Odours usually need specialist treatment, not air fresheners"
+     ]
+    },
+    {
+     "h2": "Who arranges it?",
+     "p": [
+      "Family members, landlords, letting agents and housing providers usually arrange the clean. If the police or a coroner were involved, wait until they have released the property. Nobody should feel they have to clean the scene of a loved one's death themselves."
+     ]
+    },
+    {
+     "h2": "Cost and insurance",
+     "p": [
+      "Prices depend on the size of the area, how long passed before discovery and how much needs removing, so specialists quote after a visit or with photos. Check whether the home insurance policy covers trauma cleaning, as some policies do, and ask the firm whether it can deal with the insurer directly."
+     ]
+    },
+    {
+     "h2": "What to ask a trauma cleaning firm",
+     "ul": [
+      "Is the firm insured for biohazard work, and does it hold a waste carrier licence?",
+      "Are staff trained in biohazard cleaning, for example through the National Academy of Crime Scene Cleaners or the British Institute of Cleaning Science?",
+      "Will it give a written quote and a certificate that the property has been decontaminated?",
+      "Can it arrange the removal and clearance of contaminated items?"
+     ]
+    },
+    {
+     "h2": "After the clean",
+     "p": [
+      "Once the property is safe, the rest of the home may need clearing or a deep clean. See our page on <a href=\"/trades/rubbish-removal/probate-house-clearance/\">probate house clearance in Leeds</a> and our list of <a href=\"/trades/cleaners/\">cleaners in Leeds</a> for a deep clean."
+     ]
+    },
+    {
+     "h2": "We have not listed trauma cleaning firms yet",
+     "p": [
+      "The cleaners on our Leeds list do domestic and end of tenancy cleaning, not biohazard work. We have not yet checked specialist trauma cleaners in Leeds, so we do not list any here. Use the questions above to check any firm you contact."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Who pays for trauma cleaning?",
+     "a": "Usually the property owner, landlord or the family. Some home insurance policies cover it, so check the policy before booking."
+    },
+    {
+     "q": "Can a normal cleaner do trauma cleaning?",
+     "a": "No. Biohazard cleaning needs protective equipment, training and licensed disposal of clinical waste, which most domestic cleaners do not have."
+    },
+    {
+     "q": "How quickly can a trauma cleaner come out?",
+     "a": "Many specialists offer an emergency response. Once the police or coroner have released the property, the sooner it is cleaned, the less damage is usually done."
+    },
+    {
+     "q": "Is it safe to go back into the property?",
+     "a": "Wait until the clean is finished and ask the firm to confirm the property has been decontaminated."
+    }
+   ]
+  },
+  {
+   "trade": "basement-waterproofing",
+   "slug": "cellar-tanking",
+   "name": "Cellar tanking",
+   "title": "Cellar Tanking Leeds: Tanking Costs, Membranes and Sump Pumps (2026)",
+   "description": "Cellar tanking in Leeds: 2026 tanking costs per m², tanking slurry or cavity drain membrane, sump pumps, how long it takes and what to ask a specialist.",
+   "h1": "Cellar tanking in Leeds: keeping a damp cellar dry",
+   "intro": "Wet walls, puddles after heavy rain or a musty smell coming up from the cellar. Tanking is the usual fix for Leeds cellars. Here is how it works, what it costs in 2026 and when a cavity drain membrane is the better choice.",
+   "sections": [
+    {
+     "h2": "What is cellar tanking?",
+     "p": [
+      "Tanking means coating the inside of a cellar's walls and floor with a waterproof layer, usually a cement based tanking slurry applied in several coats. It holds back water that would otherwise come through the brick or stone. It is known as Type A waterproofing in the British Standard, BS 8102."
+     ]
+    },
+    {
+     "h2": "How much does cellar tanking cost?",
+     "p": [
+      "MyBuilder gives from about £40 per m² for a small cellar up to £80 per m² or more for a high performance system, and says most jobs take 1 to 2 days. Labour runs at £110 to £220 a day for a general contractor and £200 to £400 a day for a specialist. Checkatrade gives an average of about £125 per m² for tanking a cellar or basement. See our <a href=\"/guides/basement-waterproofing-cost/\">basement waterproofing cost guide</a>."
+     ]
+    },
+    {
+     "h2": "Tanking slurry or a cavity drain membrane?",
+     "ul": [
+      "Tanking slurry is cheaper and suits storage cellars and walls that are sound and only damp",
+      "A cavity drain membrane (Type C) is a studded sheet that lets water in behind it and drains it away, so it copes better with water pressure",
+      "Cavity drain systems are often the choice for a cellar being turned into a habitable room",
+      "Cavity drain systems usually need a sump pump, so they cost more to fit and to run"
+     ]
+    },
+    {
+     "h2": "Sump pumps",
+     "p": [
+      "A sump pump sits in a pit in the cellar floor and pumps away the water a membrane collects. Ask about servicing, a backup pump and a battery backup for power cuts, as a pump that fails can flood the cellar quickly."
+     ]
+    },
+    {
+     "h2": "Preparing the cellar",
+     "ul": [
+      "Clear the cellar so the walls and floor can be reached",
+      "Old plaster, paint and salts are usually hacked off before tanking",
+      "Any wiring, meters or pipes on the walls may need moving",
+      "Ask whether the price includes plastering or boarding over the tanking afterwards"
+     ]
+    },
+    {
+     "h2": "Finding a specialist in Leeds",
+     "p": [
+      "Ask for a survey, a written specification and a guarantee, ideally insurance backed. See our list of <a href=\"/trades/basement-waterproofing/\">basement waterproofing firms in Leeds</a>. For damp in rooms above ground, see <a href=\"/trades/damp-proofing/\">damp proofing in Leeds</a>."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "How much does it cost to tank a cellar in Leeds?",
+     "a": "MyBuilder gives from about £40 per m² for a small cellar up to £80 per m² or more for a high performance system. Checkatrade gives an average of about £125 per m² for cellar tanking."
+    },
+    {
+     "q": "How long does cellar tanking take?",
+     "a": "MyBuilder says most tanking jobs take 1 to 2 days, plus drying time before the walls are finished."
+    },
+    {
+     "q": "Is tanking or a membrane better?",
+     "a": "Tanking slurry suits sound walls and storage cellars. A cavity drain membrane is usually better for a cellar with running water or one being turned into a room."
+    },
+    {
+     "q": "Does tanking need a sump pump?",
+     "a": "Tanking slurry on its own does not. A cavity drain membrane usually needs a drain or a sump pump to take the water away."
     }
    ]
   }

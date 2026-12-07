@@ -32,9 +32,12 @@ if (j.faqs?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FA
         {s.ul && <ul>{s.ul.map((t: string) => <li set:html={t} />)}</ul>}
       </>))}
     </section>
+    {!j.hide_firms && (<>
     <h2>{c.name} in Leeds we list</h2>
+    {j.firms_note && <p>{j.firms_note}</p>}
     <ul class="h-which">{c.firms.map((f: any) => <li><span class="h-which-job">{f.name}, {f.area}</span>{f.phone ? <a href={telHref(f.phone)}>Call {f.phone}</a> : <a href={f.url} rel="noopener" target="_blank">Visit website</a>}</li>)}</ul>
     <p><a href={`/trades/${c.slug}/`}>See the full {c.name.toLowerCase()} list and our checks</a></p>
+    </>)}
     {j.faqs?.length > 0 && (<section class="faq"><h2>Questions people ask</h2>{j.faqs.map((f: any) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>)}
   </div>
   <Related trade={c} jobSlug={j.slug} />
