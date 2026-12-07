@@ -82,10 +82,19 @@
      "listing": "joiners"
     },
     {
-     "name": "Windows and doors"
+     "name": "Wood burning stove installers",
+     "listing": "stove-installers"
     },
     {
-     "name": "Flooring fitters"
+     "name": "Architects",
+     "listing": "architects"
+    },
+    {
+     "name": "Flooring fitters",
+     "listing": "flooring-fitters"
+    },
+    {
+     "name": "Windows and doors"
     }
    ]
   },
@@ -105,13 +114,14 @@
      "listing": "gardeners"
     },
     {
+     "name": "Tree surgeons",
+     "listing": "tree-surgeons"
+    },
+    {
      "name": "Driveways and patios"
     },
     {
      "name": "Fencing"
-    },
-    {
-     "name": "Tree surgeons"
     }
    ]
   },
@@ -189,6 +199,10 @@
     {
      "name": "Spray foam removal",
      "listing": "spray-foam-removal"
+    },
+    {
+     "name": "Basement and cellar waterproofing",
+     "listing": "basement-waterproofing"
     },
     {
      "name": "Drainage"

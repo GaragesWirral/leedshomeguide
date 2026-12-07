@@ -1,0 +1,157 @@
+{
+  "name": "Tree surgeons",
+  "title": "Best Tree Surgeons in Leeds",
+  "slug": "tree-surgeons",
+  "kicker": "TREE WORK",
+  "intro": "A tree that has grown too big, a dead or storm damaged tree, or a stump to grind out. Below are 3 tree surgeons in Leeds with strong Google reviews, what each one does and the rules to check before any tree is cut.",
+  "services_hint": "Tree felling, pruning and stump grinding",
+  "seo_title": "Tree Surgeon Leeds: 3 Local Tree Surgeons Compared (2026)",
+  "seo_desc": "Tree surgeons in Leeds: 3 local firms with strong Google reviews. Tree felling, crown reduction and stump grinding, prices, TPOs and what to ask before you book.",
+  "h1": "Tree surgeons in Leeds: 3 local tree surgeons",
+  "list_label": "tree surgeons in Leeds",
+  "checks": [
+    "Ask for a written quote that says what will be cut, whether logs and chippings are taken away and whether the stump is included.",
+    "Ask to see public liability insurance and the chainsaw qualifications (NPTC or Lantra) of the people climbing.",
+    "Ask whether they will check for a Tree Preservation Order or conservation area before work starts."
+  ],
+  "firms": [
+    {
+      "name": "Oakwood Tree Services",
+      "domain": "oakwoodtreeservicesleeds.co.uk",
+      "url": "https://oakwoodtreeservicesleeds.co.uk/",
+      "phone": "0113 293 4634",
+      "area": "Oakwood, Leeds LS8",
+      "rating": {
+        "score": "4.9",
+        "count": 199,
+        "url": "https://www.google.com/maps/search/?api=1&query=Oakwood+Tree+Services+Leeds",
+        "read": "7 December 2026"
+      },
+      "claims": [
+        "No company number shown on its website",
+        "NPTC trained staff and £5 million liability insurance, says its website",
+        "Also sells logs and wood chip"
+      ],
+      "services": [
+        "Tree felling and dismantling",
+        "Crown reduction and thinning",
+        "Stump grinding and storm damage"
+      ],
+      "why": "A tree surgery firm in north east Leeds with the most Google reviews of any tree surgeon we found in the city. It handles felling, pruning, hedges and stump grinding, and takes on storm damaged and hazardous trees across West Yorkshire.",
+      "logo": "",
+      "logo_bg": "light"
+    },
+    {
+      "name": "Matt Sellars Tree Surgeon",
+      "domain": "mattsellars-treesurgeon.co.uk",
+      "url": "https://mattsellars-treesurgeon.co.uk/",
+      "phone": "07703 328674",
+      "area": "Garforth, Leeds LS25",
+      "rating": {
+        "score": "5.0",
+        "count": 161,
+        "url": "https://www.google.com/maps/search/?api=1&query=Matt+Sellars+Tree+Surgeon+Limited+Garforth",
+        "read": "7 December 2026"
+      },
+      "claims": [
+        "Matt Sellars Tree Surgeon Limited: Companies House 08237289, active since 2012",
+        "Offering tree care since 1992",
+        "Up to £10 million public liability insurance, says its website"
+      ],
+      "services": [
+        "Tree removal and felling",
+        "Pruning and crown thinning",
+        "Stump grinding and ash dieback work"
+      ],
+      "why": "A long running tree surgeon based in Garforth, east Leeds. The owner holds a National Diploma in Urban Forestry, and the firm works for homes, schools and housing associations, including ash dieback assessment and removal.",
+      "logo": "/firm-logos/mattsellars.webp",
+      "logo_bg": "light"
+    },
+    {
+      "name": "All Aspect Trees",
+      "domain": "allaspecttreesltd.co.uk",
+      "url": "https://allaspecttreesltd.co.uk/",
+      "phone": "0113 443 5290",
+      "area": "Seacroft, Leeds LS14",
+      "rating": {
+        "score": "5.0",
+        "count": 136,
+        "url": "https://www.google.com/maps/search/?api=1&query=All+Aspect+Trees+Ltd+Leeds",
+        "read": "7 December 2026"
+      },
+      "claims": [
+        "All Aspect Trees Ltd: Companies House 10789658, active since 2017",
+        "City & Guilds NPTC qualified, says its website",
+        "£5 million public liability insurance, says its website"
+      ],
+      "services": [
+        "Tree removal and felling",
+        "Crown reduction and pruning",
+        "Stump grinding and hedge cutting"
+      ],
+      "why": "A tree surgery firm in Seacroft that covers most of Leeds, from Roundhay and Moortown to Morley, Pudsey and Wetherby. It offers emergency tree removal as well as planned pruning, felling and stump grinding.",
+      "logo": "/firm-logos/allaspect.webp",
+      "logo_bg": "light"
+    }
+  ],
+  "guide": [
+    {
+      "h2": "What does a tree surgeon do?",
+      "p": [
+        "A tree surgeon, also called an arborist, prunes, reduces and fells trees safely, usually by climbing with ropes and chainsaws. Most also grind out stumps, cut hedges and take the waste away. For small garden jobs such as hedge trimming, a <a href=\"/trades/gardeners/\">gardener in Leeds</a> may be cheaper."
+      ]
+    },
+    {
+      "h2": "How much does a tree surgeon cost in Leeds?",
+      "p": [
+        "Checkatrade's May 2026 tree removal guide gives an average of £1,190 to £1,720 to remove a tree up to 50 feet tall, and £250 to £360 to prune a small tree, £420 to £600 for a medium tree and £750 to £1,080 for a large one. MyBuilder puts small tree removal at £150 to £500 and stump grinding at £70 to £600. See <a href=\"/trades/tree-surgeons/tree-removal/\">tree removal in Leeds</a> for more on felling costs."
+      ]
+    },
+    {
+      "h2": "Tree Preservation Orders and conservation areas",
+      "p": [
+        "Many trees in Leeds are protected by a Tree Preservation Order (TPO), and trees in a conservation area are protected too. You need consent from Leeds City Council before cutting a TPO tree, and you must give the council six weeks' notice before most work on a tree in a conservation area. A good tree surgeon will check this for you, but it is your responsibility as the owner."
+      ]
+    },
+    {
+      "h2": "Qualifications and insurance",
+      "p": [
+        "Tree work is not regulated, so anyone can call themselves a tree surgeon. Ask for NPTC or Lantra chainsaw certificates and public liability insurance. The Arboricultural Association runs an ARB Approved Contractor scheme, and you can search its online register to check a firm's claim."
+      ]
+    },
+    {
+      "h2": "Common tree jobs in Leeds",
+      "ul": [
+        "Crown reduction to bring a large tree back from a house",
+        "Felling dead, diseased or dangerous trees, including ash dieback",
+        "Removing conifers and leylandii hedges",
+        "Stump grinding after a tree comes down",
+        "Clearing storm damage"
+      ]
+    },
+    {
+      "h2": "When to book",
+      "p": [
+        "Most tree work can be done all year, but nesting birds are protected by law, so check for active nests before cutting in spring and summer. Winter is often a good time for pruning, when leaves are off and the shape of the tree is easier to see."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a tree surgeon cost in Leeds?",
+      "a": "Checkatrade's May 2026 guide gives £1,190 to £1,720 on average to remove a tree up to 50 feet tall, and £250 to £1,080 to prune a tree depending on its size. Stump grinding is usually extra."
+    },
+    {
+      "q": "Do I need permission to cut down a tree in Leeds?",
+      "a": "You need consent from Leeds City Council for a tree with a Tree Preservation Order, and you must give six weeks' notice for most work on trees in a conservation area. Check before any work starts."
+    },
+    {
+      "q": "Is a tree surgeon the same as an arborist?",
+      "a": "Mostly, yes. Both care for and cut trees. Some arborists also write tree surveys and reports for planning or mortgage purposes."
+    },
+    {
+      "q": "Will a tree surgeon take the waste away?",
+      "a": "Most do, by chipping branches on site and taking the wood. Check the quote, as some leave logs if you want them and some charge extra for waste removal."
+    }
+  ]
+}
