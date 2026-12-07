@@ -58,9 +58,20 @@ MyJobQuote's figures include VAT and the stove. Its average across all jobs is a
 
 MyBuilder gives similar ranges for the main parts: £400 to £1,500 for the stove, £500 to £1,200 for a chimney or flue liner and £100 to £500 for a hearth.
 
-## With a chimney or without?
+## Wood burner installation cost: with a chimney or without?
 
 If your home has a working chimney, most installers line it with a stainless steel flue liner, fit a register plate and connect the stove. This is the cheapest route. If there is no chimney, or the old one is unsafe, a twin wall insulated flue runs from the stove up through the house or out through an outside wall and up past the roof line. That adds the most to the price.
+
+## Flue liners and twin wall flue systems
+
+Most log burner installation costs come down to the flue system. In a brick chimney, flexible flue liners made of stainless steel run from the stove to the chimney pot, and MyJobQuote puts a chimney liner at about £800 supplied and fitted. Without a chimney, the installer needs to install a twin wall flue, which MyJobQuote puts at £1,900 to £3,300. A short flue pipe connects the side or top of the stove to the liner or flue.
+
+## Choosing a new stove
+
+- **Heat output**: a 5kW stove suits most living rooms, and a bigger room or open plan space may need more. Your installer should work this out before you buy
+- **Ecodesign stove**: most new wood burning stoves sold in the UK meet Ecodesign limits, which cut smoke compared with an old stove
+- **Wood stove or multi fuel stove**: a wood stove burns logs and wood briquettes only, while a multi fuel stove can also burn approved smokeless fuel
+- **A stove package** from an installer can include the stove and hearth, the liner and fitting for one price, which makes quotes easier to compare
 
 ## HETAS and building control
 
@@ -79,9 +90,9 @@ Most of Leeds is a smoke control area. You can only burn wood in a stove there i
 - **A new hearth** or a stone or slate fire surround
 - **Scaffolding** to reach the chimney pot and fit a cowl
 
-## Running costs
+## Installing a log burner: running costs
 
-After installation, budget for chimney sweeping at least once a year. HETAS advises sweeping at least twice a year when burning wood. Seasoned logs bought by the load are the main ongoing cost.
+After installation, budget for chimney sweeping at least once a year. HETAS advises sweeping at least twice a year when burning wood. Seasoned logs bought by the load are the main ongoing cost. Annual chimney sweeps also help prevent chimney fires, and a carbon monoxide alarm should be fitted in the same room as the new wood burner.
 
 ## Finding a stove installer in Leeds
 

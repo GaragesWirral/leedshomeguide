@@ -106,3 +106,26 @@ MyBuilder cellar tanking cost https://www.mybuilder.com/damp-proofing/price-guid
 Architect fees: MyJobQuote (last updated 2 Sep 2026) https://www.myjobquote.co.uk/costs/architect-prices : average £4,500, usually 5% to 12%, £2,000 to £4,800 on a £40,000 extension. Checkatrade architect fees (last updated 3 Sep 2024) https://www.checkatrade.com/blog/cost-guides/architect-fees/ : 5% to 12%; single storey extension planning application £1,000 to £2,500.
 Garden design: MyJobQuote (last updated 22 Sep 2026) https://www.myjobquote.co.uk/costs/garden-design : average £1,950, 1 to 4 weeks. MyBuilder garden landscaping cost https://www.mybuilder.com/gardening-landscaping/price-guides/garden-landscaping-cost : basic design plan £30 to £80/m², detailed plan £80 to £150/m².
 Probate clearance uses the house clearance figures already logged (Checkatrade June 2026, MyBuilder 21 Aug 2026). Trauma cleaning page gives no prices: no independent 2026 source found (only cleaning firms' own pages and a 2020 Checkatrade guide).
+
+### Week 9 NeuronWriter scores (7 December 2026)
+
+Scored by pasting the built page HTML. Boosted pages had a section added before scoring; tree surgeons was the only page scored before and after.
+
+| Page | Score |
+|---|---|
+| /trades/tree-surgeons/ | 68 before, 80 after boost |
+| /trades/flooring-fitters/ | 82 |
+| /trades/stove-installers/ | 82 (boosted) |
+| /trades/basement-waterproofing/ | 83 (boosted) |
+| /trades/architects/ | 79 |
+| /trades/tree-surgeons/tree-removal/ | 72 (boosted) |
+| /trades/flooring-fitters/laminate-flooring/ | 79 (boosted) |
+| /trades/flooring-fitters/floor-sanding/ | 79 (boosted) |
+| /trades/landscapers/garden-design/ | 82 (boosted) |
+| /trades/rubbish-removal/probate-house-clearance/ | 85 (boosted) |
+| /trades/cleaners/trauma-cleaning/ | 75 (boosted) |
+| /trades/basement-waterproofing/cellar-tanking/ | 79 (boosted) |
+| /guides/wood-burning-stove-installation-cost/ | 86 (boosted) |
+| /guides/basement-waterproofing-cost/ | 79 (boosted) |
+
+Boost text uses no new prices; all figures are the sources already logged above.

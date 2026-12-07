@@ -60,6 +60,16 @@ MyBuilder says most tanking projects take 1 to 2 days.
 
 Tanking (Type A) is a waterproof slurry or render applied to the walls and floor that holds water back. A cavity drain membrane (Type C) is a studded plastic sheet fixed to the walls and floor. Water is allowed in behind it and is channelled to a drain or a sump pump. MyBuilder notes that cavity drain systems cost more than internal slurry tanking. They are often used where a cellar has running water or is being turned into a habitable room, because they cope better with water pressure. The British Standard for basement waterproofing, BS 8102, sets out how to choose a system.
 
+## Types of waterproofing
+
+BS 8102 describes three types of waterproofing systems for a basement or cellar:
+
+- **Type A, tanking**: a barrier such as slurry or a waterproofing membrane bonded to the walls and floor, often used for internal tanking of existing basements
+- **Type B, structurally integral**: waterproof concrete built into the structure, mostly used on new basements rather than retrofit basement waterproofing
+- **Type C, drained protection**: a cavity drain membrane with drainage channels and pump systems, which manages water ingress rather than blocking it
+
+On existing basements in older houses, internal tanking or a Type C system is most common. External waterproofing means digging down outside the walls, which is rarely practical in a terrace.
+
 ## Sump pumps
 
 A cavity drain system usually needs a sump pump to take water away. MyBuilder lists the pump as a possible extra cost. Ask for the pump, the sump pit, a backup pump or battery and yearly servicing to be priced separately, as these add to both the fitting cost and the running cost.
@@ -72,6 +82,23 @@ A cavity drain system usually needs a sump pump to take water away. MyBuilder li
 - **Running water or a high water table**, which needs a more robust system
 - **Finishing**, such as plastering or boarding over the waterproofing, flooring and lighting
 - **Turning the cellar into a room**, which may need building regulations approval, ventilation and a fire escape route
+
+## Additional costs and hidden costs
+
+The cost to waterproof a cellar is not only the system. Hidden costs that can show up in a waterproofing quote include a damp survey, removing old plaster and rubbish, new drainage to take water away, electrics for the sump pump, and the finishing work once the cellar is dry. Labour costs and material costs should be shown separately so you can compare quotes like for like.
+
+## What a waterproofing quote should include
+
+- A survey of the basement and the cause of the water ingress
+- Which system is proposed, Type A, B or C, and why
+- The area in m² of walls and floor to be treated
+- Drainage and pump systems, with servicing costs
+- Making good and finishing, or a note that these are extra
+- The length and type of guarantee
+
+## Do I need a survey before a waterproofing quote?
+
+Yes. A specialist should survey the basement before giving a price, so the waterproofing designs match the water table and the condition of the basement walls.
 
 ## Guarantees
 
