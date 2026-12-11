@@ -1,6 +1,6 @@
 ---
-title: "EPC C Checklist for Leeds Landlords: What to Budget (2026) | Leeds Home Guide"
-h1: "EPC C checklist for Leeds landlords: what to check and budget"
+title: "EPC C Checklist for Landlords in Leeds: Compliance and Costs (2026) | Leeds Home Guide"
+h1: "EPC C checklist for landlords in Leeds: compliance and costs"
 description: "A step by step EPC C checklist for Leeds landlords: the 2030 rule, the £10,000 cap, and dated costs for an EPC, insulation and a new boiler. Checked December 2026."
 kicker: "Landlords"
 category: "For landlords"
@@ -15,6 +15,8 @@ related: "damp-proofing"
 sources:
   - name: "GOV.UK: Improving the energy performance of privately rented homes, government response (21 January 2026)"
     url: "https://www.gov.uk/government/consultations/improving-the-energy-performance-of-privately-rented-homes-2025-update"
+  - name: "GOV.UK: Domestic private rented property minimum energy efficiency standard, landlord guidance"
+    url: "https://www.gov.uk/guidance/domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance"
   - name: "GOV.UK: Energy Performance Certificates (EPC valid for 10 years)"
     url: "https://www.gov.uk/buy-sell-your-home/energy-performance-certificates"
   - name: "GOV.UK: Find an energy certificate"
@@ -38,14 +40,20 @@ faqs:
     a: "Yes. The cost cap is £10,000 per property. If the home still cannot meet the standard after qualifying spending up to the cap, the landlord can register an exemption that lasts 10 years."
   - q: "Does an EPC of C that I already have still count?"
     a: "The government says a home with a current EPC of C or above, rated before 1 October 2029, is treated as compliant until that certificate expires. An EPC is valid for 10 years."
+  - q: "What is the minimum EPC rating for a rental property now?"
+    a: "Under the minimum energy efficiency standard, a private rented property must currently be rated at least band E. Since 1 April 2020 landlords cannot let or continue to let a property rated F or G unless a valid exemption is registered on the PRS Exemptions Register."
   - q: "How much does a new EPC cost?"
     a: "Checkatrade puts an EPC at about £65 to £120 (last updated May 2026). Prices vary with the size of the property."
   - q: "What is the cheapest upgrade to start with?"
     a: "Loft insulation is usually the cheapest of the main upgrades. Checkatrade gives about £654 for 270mm quilt insulation in a terraced house, excluding VAT (updated November 2026)."
 ---
-This EPC C checklist for Leeds landlords sets out what the new rule means and what to check, in order, before you spend money. The figures are national guide prices, each with its source and date. They are not Leeds quotes, so always get written quotes for your own property.
+This EPC C checklist for landlords in Leeds sets out what the new energy efficiency rule means for your rental property, how compliance works, and what to check, in order, before you spend money. The figures are national guide prices, each with its source and date. They are not Leeds quotes, so always get written quotes for your own property.
 
-## What the EPC C rule says
+## The rule today: a minimum EPC rating of band E
+
+Under the minimum energy efficiency standard (GOV.UK landlord guidance), a domestic private rented property must have a valid EPC and be rated at least band E. Since 1 April 2020 you cannot let, or continue to let, a property rated F or G, even to an existing tenant, unless you have registered a valid exemption on the PRS Exemptions Register. Penalties are capped at £5,000 per property.
+
+## What the band C rule for 2030 says
 
 From the government response published on 21 January 2026:
 
@@ -56,11 +64,11 @@ From the government response published on 21 January 2026:
 
 There is more background in our news story on [EPC C by 2030 for Leeds landlords](/news/epc-c-rented-homes-2030/).
 
-## The checklist, step by step
+## EPC checklist for landlords, step by step
 
-### 1. Find your current EPC and its expiry date
+### 1. Check your current EPC rating and when the EPC expires
 
-Search by postcode on the GOV.UK [find an energy certificate](https://www.gov.uk/find-energy-certificate) service. Note the rating, the expiry date and the recommendations on the certificate. An EPC is valid for 10 years. If yours is out of date or you have made improvements since, a new one costs about **£65 to £120** (Checkatrade, last updated May 2026).
+Search by postcode on the GOV.UK [find an energy certificate](https://www.gov.uk/find-energy-certificate) service. Note the energy efficiency rating, the band, the expiry date and the recommendations on the energy performance certificate. An EPC is valid for 10 years, and you must have a valid EPC to offer a new tenancy to a new tenant. If yours has expired, or you have made improvements since the last EPC assessment, a new one costs about **£65 to £120** (Checkatrade, last updated May 2026). A band C rating secured before 1 October 2029 counts until that EPC expires, so timing matters.
 
 ### 2. Deal with damp before insulating
 
@@ -87,7 +95,11 @@ Spending on qualifying improvements counts towards the £10,000 cap. Keep invoic
 
 If you let in one of Leeds' licensing areas, licence conditions apply as well. See [selective licensing in Leeds](/guides/selective-licensing-leeds/) and our news on the [Leeds landlord register deadline](/news/leeds-landlord-register-deadline-july-2027/).
 
-## A sample budget for a Leeds terraced house
+## EPC exemptions and the £10,000 cap
+
+If a property still cannot reach band C after qualifying spending of £10,000, the government response says you can register an exemption lasting 10 years. Under today's rules, exemptions go on the PRS Exemptions Register, which members of the public can search. Keep your EPC, quotes and invoices together so you can show why an exemption applies.
+
+## A sample budget to improve your EPC rating in a Leeds terraced house
 
 | Job | Typical cost | Source and date |
 |---|---|---|

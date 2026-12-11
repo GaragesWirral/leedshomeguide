@@ -1,16 +1,16 @@
 ---
-title: "How to Check a Tradesperson in Leeds: Free Checklist (2026) | Leeds Home Guide"
-h1: "How to check a tradesperson in Leeds: a free checklist"
-description: "A free checklist for checking a tradesperson in Leeds before you book: Gas Safe, NICEIC and NAPIT, TrustMark, HSE asbestos licences, Companies House and your rights."
+title: "How to Check a Tradesperson in Leeds: Find a Trusted Trader (2026) | Leeds Home Guide"
+h1: "How to check a tradesperson in Leeds and find a trusted trader"
+description: "How to check a tradesperson in Leeds before you book: Gas Safe, NICEIC, TrustMark, HSE licences, Companies House, Trading Standards and your rights. Free checklist."
 kicker: "Checklist"
 category: "Hiring a tradesperson"
 intro: "A plain English checklist for checking any tradesperson before you let them start work on your home."
 updated: "11 December 2026"
 updatedISO: "2026-12-11"
 quick:
-  label: "Time it takes"
-  value: "About 10 minutes"
-  note: "Every check on this page is free and can be done online before you book."
+  label: "Checking a tradesperson"
+  value: "Free"
+  note: "Every check on this page is free and takes about 10 minutes online before you book."
 related: "builders"
 sources:
   - name: "Gas Safe Register"
@@ -29,6 +29,8 @@ sources:
     url: "https://find-and-update.company-information.service.gov.uk/"
   - name: "GOV.UK: Door to door sales, cancellation rights"
     url: "https://www.gov.uk/doorstep-selling-regulations"
+  - name: "West Yorkshire Trading Standards: Contact Trading Standards"
+    url: "https://www.wyjs.org.uk/trading-standards/contact-trading-standards/"
 faqs:
   - q: "How do I check a gas engineer is registered?"
     a: "By law anyone working on gas appliances must be on the Gas Safe Register. Ask to see their Gas Safe ID card, check the back for the types of gas work they can do, and look them up on the Gas Safe Register website."
@@ -36,22 +38,24 @@ faqs:
     a: "Use an electrician registered with a competent person scheme such as NICEIC or NAPIT, and look them up on the scheme's own website. GOV.UK says replacing a fuse box and changing electrics near a bath or shower can need building regulations approval, which a registered electrician can sign off."
   - q: "Can I cancel work I agreed to at home?"
     a: "For most contracts made in your home, GOV.UK says the trader must tell you that you can cancel up to 14 days after the contract was made. If they do not tell you, you can cancel at any time in the next 12 months."
+  - q: "How do I report a rogue trader in Leeds?"
+    a: "West Yorkshire Trading Standards covers Leeds, but it asks consumers not to call it directly. Report a trader, a scam or unfair trading to the Citizens Advice Consumer Service on 0808 223 1133 or through its online form, and the details are passed to Trading Standards. If a trader at your door makes you feel unsafe, call the police."
   - q: "Is a limited company always better than a sole trader?"
     a: "No. Many good trades are sole traders. If a firm says it is a limited company, check the name and status on Companies House, and walk away if it is dissolved or being struck off."
 ---
-Knowing how to check a tradesperson before you book them is the simplest way to avoid cowboy builders and overpriced repairs in Leeds. Every check below is free, most take a minute or two online, and none of them require you to take anyone's word for it.
+Knowing how to check a tradesperson before you book them is the simplest way to find a reliable, trusted trader and avoid cowboy builders and overpriced repairs in Leeds. Every check below is free for any homeowner or customer, most take a minute or two online, and none of them require you to take anyone's word for it.
 
-## The 10 minute checklist
+## The 10 minute checklist for homeowners
 
 1. **Check the right register for the job** (see the table below).
 2. **Check the company** on Companies House if they say they are a limited company.
 3. **Get the quote in writing**, with what is and is not included.
 4. **Agree how and when you pay.** Avoid paying the full amount upfront.
-5. **Read reviews in more than one place**, not just on their own website.
+5. **Read reviews in more than one place**, not just on their own website, and ask a neighbour who they used.
 6. **Know your cancellation rights** if you agree to work at home.
 7. **Ask for the paperwork** when the job is finished: certificates, guarantees and building regulations sign off where it applies.
 
-## Which register to check for which job
+## Which register or trade association to check for which trade
 
 | Job | Register to check | What to look for |
 |---|---|---|
@@ -81,11 +85,21 @@ Higher risk asbestos work, such as sprayed coatings, lagging and most insulating
 
 If a firm says it is a limited company, search its name on Companies House. Check the company number, that it is active, and how long it has existed. Be wary of a company that is dissolved, in liquidation or has a proposal to strike off. A sole trader will not appear on Companies House, and that is normal.
 
-## Your rights if you agree to work at home
+## Your rights as a consumer if you agree to work at home
 
 For most contracts made in your home, GOV.UK says the trader must tell you that you can cancel up to 14 days after the contract was made, without giving a reason. If they do not tell you about this right, you can cancel at any time in the next 12 months. Be very wary of anyone who knocks on the door, says work is urgent and pushes you to decide on the spot.
 
-## Warning signs to walk away from
+## Get more than one written quote
+
+For anything bigger than a small repair, ask at least 3 quotes from different firms, whether you need a plumber, a builder or a roofer. Compare what each quote includes, not just the total. A reputable tradesman will put the price, the work, the start date and the payments in writing, and will not mind you checking their registration first. Agree stage payments for a big job, so you only pay for work that has been done.
+
+## Trading Standards and trusted traders in Leeds
+
+Trading Standards for Leeds is run by West Yorkshire Trading Standards, which also covers Bradford, Calderdale, Kirklees and Wakefield. It asks consumers not to call it with a complaint. Instead, report a trader, a scam or unfair trading to the Citizens Advice Consumer Service on 0808 223 1133 or through its online form, and the details are passed to Trading Standards. If someone on your doorstep makes you feel unsafe, call the police.
+
+Trusted trader schemes and trade associations can help you find local traders, but check what each one actually looks at before you rely on it, and still run through the register checks on this page yourself.
+
+## Warning signs of a rogue trader
 
 - No written quote, or a quote with no business name or address on it.
 - A large cash payment asked for before any work starts.
