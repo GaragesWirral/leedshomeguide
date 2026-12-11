@@ -142,3 +142,6 @@ Checkatrade new boiler cost (October 2026) and MyBuilder damp survey cost (Augus
 GOV.UK when you need building regulations approval (read 11 Dec 2026): replace fuse boxes and connected electrics; change electrics near a bath or shower; install or replace a heating system; competent person scheme means no separate application.
 GOV.UK door to door sales (read 11 Dec 2026): customer can cancel up to 14 days after the contract; if not told, can cancel within the next 12 months.
 HSE licensable work with asbestos (read 11 Dec 2026): links to the list of current licensed asbestos contractors (CONIAC).
+GOV.UK domestic private rented property minimum energy efficiency standard guidance (read 11 Dec 2026): minimum band E today; F and G cannot be let since 1 April 2020; exemptions on the PRS Exemptions Register; financial penalties up to £5,000 per property.
+West Yorkshire Trading Standards, wyjs.org.uk (read 11 Dec 2026): complaints go via the Citizens Advice Consumer Service, 0808 223 1133.
+NeuronWriter scores on preview, 11 Dec 2026: check a tradesperson 84, EPC C landlord checklist 82.
