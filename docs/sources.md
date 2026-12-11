@@ -129,3 +129,16 @@ Scored by pasting the built page HTML. Boosted pages had a section added before 
 | /guides/basement-waterproofing-cost/ | 79 (boosted) |
 
 Boost text uses no new prices; all figures are the sources already logged above.
+
+## 11 December 2026: EPC C landlord checklist and tradesperson checklist
+
+GOV.UK government response, improving the energy performance of privately rented homes (published 21 Jan 2026, read 11 Dec 2026): single compliance date 1 October 2030; cost cap £10,000; exemptions valid 10 years; fabric standard first, then heating system or smart readiness standard; current EPC C or above rated before 1 Oct 2029 compliant until expiry.
+GOV.UK energy performance certificates (read 11 Dec 2026): EPC valid for 10 years; must have an EPC when renting out a property.
+Checkatrade EPC cost (last updated May 2026): £65 to £120.
+Checkatrade loft insulation cost (updated 11/26): 270mm quilt terraced £654, semi £825, detached £1,206, ex VAT.
+Checkatrade cavity wall insulation cost (last updated July 2026): £950 to £4,600; mid terrace £1,800, semi £2,700, detached £4,600, flat £950.
+The Eco Experts internal wall insulation costs (updated 6 July 2026): £60 to £100 per m².
+Checkatrade new boiler cost (October 2026) and MyBuilder damp survey cost (August 2026): reused from existing guides.
+GOV.UK when you need building regulations approval (read 11 Dec 2026): replace fuse boxes and connected electrics; change electrics near a bath or shower; install or replace a heating system; competent person scheme means no separate application.
+GOV.UK door to door sales (read 11 Dec 2026): customer can cancel up to 14 days after the contract; if not told, can cancel within the next 12 months.
+HSE licensable work with asbestos (read 11 Dec 2026): links to the list of current licensed asbestos contractors (CONIAC).
