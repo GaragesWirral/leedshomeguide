@@ -8,9 +8,9 @@ intro: "A practical EPC C checklist for Leeds landlords, with the 2030 rules and
 updated: "11 December 2026"
 updatedISO: "2026-12-11"
 quick:
-  label: "New standard for private rented homes"
-  value: "EPC C by 1 October 2030"
-  note: "Cost cap £10,000 per property, then a 10 year exemption can be registered (GOV.UK government response, 21 January 2026)."
+  label: "Spending cap to reach EPC C by 1 October 2030"
+  value: "Up to £10,000 per property"
+  note: "If you reach the cap and the home is still below C, a 10 year exemption can be registered (GOV.UK government response, 21 January 2026)."
 related: "damp-proofing"
 sources:
   - name: "GOV.UK: Improving the energy performance of privately rented homes, government response (21 January 2026)"
