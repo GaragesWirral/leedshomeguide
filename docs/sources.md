@@ -145,3 +145,46 @@ HSE licensable work with asbestos (read 11 Dec 2026): links to the list of curre
 GOV.UK domestic private rented property minimum energy efficiency standard guidance (read 11 Dec 2026): minimum band E today; F and G cannot be let since 1 April 2020; exemptions on the PRS Exemptions Register; financial penalties up to £5,000 per property.
 West Yorkshire Trading Standards, wyjs.org.uk (read 11 Dec 2026): complaints go via the Citizens Advice Consumer Service, 0808 223 1133.
 NeuronWriter scores on preview, 11 Dec 2026: check a tradesperson 84, EPC C landlord checklist 82.
+
+## Week 10 (14 December 2026)
+
+### Firms (Google ratings read 14 December 2026; Companies House checked the same day)
+
+Fencing:
+- Silverwood Fencing & Gates, 07880 841494, Leeds, 5.0 from 248. Not found on Companies House (SILVERWOOD FENCING CO. LIMITED in Mirfield was dissolved in 2010 and is not linked). Website: fencing since 1992, BS 1722, fully insured.
+- Care Fencing, 0113 322 7900, 1 Carlton Moor Mews, Middleton LS10, 5.0 from 242. No company found. Website: covers Leeds, Bradford, Wakefield, free quotes.
+- First 4 Fencing, 07885 597832, Kent Road, Pudsey LS28, 4.8 from 43. No company found. Website: family run, over 20 years, guaranteed workmanship.
+- Considered: Thompson Fencing (5.0 from 84, no website), GW Fencing (4.9 from 66, no website).
+
+Driveways and patios:
+- Hardstone Drives, 0113 511 8752, Airedale House business centre, 423 Kirkstall Road LS4, 4.9 from 66. No company found under the trading name. Website: fully insured, free site survey.
+- Heritage Paving & Landscaping, 07563 819258, Pudsey LS28, 5.0 from 59. No company found (the HERITAGE PAVING companies on the register are elsewhere). Website: 5 year guarantee, £10m insured, dropped kerbs.
+- Spartan Paving & Landscaping Limited, 0113 279 9311, Whincover View LS12, 4.9 from 36. Companies House 16192050, active, incorporated 17 January 2025, no strike off notice. Website: up to 10 year guarantee, no upfront deposit.
+- Considered: DM Drives and Patios (4.8 from 63, website did not load), Advance Drives and Patios (4.3 from 15).
+
+Garden rooms (2 firms: thin field):
+- SmartSpaces, 0800 634 5223, Airedale House, 423 Kirkstall Road LS4, 4.7 from 43. SmartSpaces Gardens Ltd, Companies House 10704330, active, incorporated 3 April 2017. Website: 10 year structural guarantee, made in Yorkshire, 5 to 10 day builds.
+- The Garden Room Guru, 0113 460 4568 (from its contact page; Google shows no phone), 8 Hetton Road LS8, 4.5 from 40. The Garden Room Guru Ltd, Companies House 15145362, active, incorporated 18 September 2023. Website prices: 3m x 3m £23,290, 4m x 3m £25,690, 5m x 3m £31,360, including VAT, base and installation.
+- Considered: My Eco Garden Room, Pudsey (4.5 from 8), Leeds Garden Buildings (4.1 from 16), Direct Garden Buildings (3.6 from 32), Tiger Sheds (3.0 from 838).
+
+Stairlifts:
+- Leodis Stairlifts, 0113 265 2540, York Road, Leeds, 4.8 from 67. Leodis Stairlifts Ltd, Companies House 06749956, active (number also on its website). Website: since 1991, up to 5 years warranty, 24/7 callouts.
+- Yorkshire Stairlifts, 0800 211 8523, Kirk Lane, Yeadon LS19, 4.9 from 93. Yorkshire Stairlifts Limited, Companies House 07705692, active. Website: since 2011, family run, 24 hour support, rental, reconditioned, free removals.
+- Stairlifts Warehouse, 0330 043 3908, Unit 2, Silver Court, Intercity Way LS13, 5.0 from 222. No company number on its website. Website: buys and removes stairlifts nationally, fits reconditioned stairlifts with 1 year warranty.
+- Not listed: Senior Stairlifts and Acorn (national firms), Affordable Stairlifts (Bradford).
+
+### Prices (read 14 December 2026)
+
+- Fencing: MyJobQuote fence installation (last updated 30 September 2026): £110 to £120 per metre installed, average about £1,500, 1 to 2 days, labour £300 to £400 a day. MyBuilder garden fence cost: softwood £50 to £75 per metre installed, hardwood £75 to £110, composite £85 to £150, old fence removal £20 to £30 per metre.
+- Fence repair: MyBuilder fence repair: minor fixes £20 to £50, rotten post about £150, basic repairs £150 to £300. MyJobQuote fence repair (last updated 5 November 2026): timber panel £30 to £65.
+- Gates: MyJobQuote hanging a gate (last updated 8 October 2026): average about £450, 3 to 5 hours; wooden gate on two concreted timber posts £300 to £500; metal gate on brickwork £150 to £200; pair of wooden driveway gates £650 to £1,000. MyJobQuote electric gates (last updated 14 September 2026): average about £3,000.
+- Driveways: Checkatrade driveway cost (updated April 2026): tarmac about £90 per m², block paving about £100, resin bound about £120. MyJobQuote new driveway (last updated 6 October 2026): £2,500 to £8,000 for 60m².
+- Patios: MyBuilder patio cost: concrete slabs £50 to £90 per m², Indian sandstone £70 to £120, porcelain £90 to £150. MyJobQuote patio (last updated 14 September 2026): average about £1,200.
+- Garden rooms: MyJobQuote garden room (last updated 6 October 2026): average about £32,000, £1,700 to £2,200 per m², 1 to 3 weeks. The Garden Room and Annexe Guide October 2026 survey of 42 UK companies: 3m x 3m about £19,700, 4m x 3m about £22,200, including VAT and installation. Checkatrade garden room (updated April 2026): self assembly mini garden office £2,500 to £8,000.
+- Stairlifts: Which? stairlifts from the council (dated 24 August 2026): straight £2,000 to £4,000, curved £4,500 to £8,000 or more (2026 manufacturer prices); rental installation about £350 to over £1,500, monthly from about £40 to £150 or more; batteries about £85 a pair, up to about £300 lithium. Which? survey of owners: straight £3,371, curved £4,728 average paid. Homecare.co.uk (last updated 24 September 2026): reconditioned £1,200 to £2,500; DFG maximum in England £30,000.
+- House rewiring: MyJobQuote house rewire cost in Leeds: 2 bed house £4,600, 3 bed house £6,600, 4 bed house £8,700. MyJobQuote rewiring a house (last updated 7 September 2026): average about £5,500, 3 to 7 days. MyBuilder: 3 bed house £4,500 to £8,000.
+- Exterior painting: Checkatrade exterior painting: £20 to £40 per m², average about £30, about £2,700 for a 90 m² semi. MyJobQuote exterior painting (last updated 6 October 2026): average about £3,650, 3 to 5 days. Which? Trusted Traders survey (November 2025): £600 to £4,500 for a 3 bed semi repaint.
+- HMO fire alarms: BestBuilders fire alarm installation cost (updated August 2026): landlord or HMO Grade D1 system £400 to £900, small Grade A panel system £1,200 to £2,500, annual service and certificate £90 to £300. Standards: BS 5839 Part 6:2019, BS 5266; Leeds City Council Fire Safety Principles for Residential Accommodation and HMO licence advisory notes.
+- Safes: MyBuilder safe installation: £200 to £900. Checkatrade safe installation: £150 to £2,000, average about £1,100; small safe £150 to £250.
+
+Logos saved: Care Fencing, First 4 Fencing, Hardstone Drives. Letter badges for the rest.

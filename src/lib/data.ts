@@ -55,6 +55,10 @@ export const icons: Record<string, string> = {
   'stove-installers': '<path d="M9 3h2v4M6 7h12v12H6z"/><path d="M9 12h6v4H9zM6 19v2M18 19v2"/>',
   'basement-waterproofing': '<path d="M3 10 12 4l9 6"/><path d="M5 9v12h14V9"/><path d="M12 13c1.5 2 2.5 3 2.5 4a2.5 2.5 0 0 1-5 0c0-1 1-2 2.5-4z"/>',
   architects: '<path d="M4 20 12 4l8 16"/><path d="M7 14h10"/><path d="M12 4v4"/>',
+  fencing: '<path d="M4 21V7l2-3 2 3v14M10 21V7l2-3 2 3v14M16 21V7l2-3 2 3v14"/><path d="M3 11h18M3 17h18"/>',
+  'driveways-and-patios': '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/>',
+  'garden-rooms': '<path d="M3 10h18L12 4z"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/>',
+  stairlifts: '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M9 11h3v3H9z"/>',
 };
 // Coming soon trades, in group order, from trades.json.
 export const comingSoon: string[] = groups.flatMap((g) => g.soon);

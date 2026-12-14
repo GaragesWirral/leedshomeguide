@@ -94,6 +94,10 @@
      "listing": "flooring-fitters"
     },
     {
+     "name": "Stairlift installers",
+     "listing": "stairlifts"
+    },
+    {
      "name": "Windows and doors"
     }
    ]
@@ -118,10 +122,16 @@
      "listing": "tree-surgeons"
     },
     {
-     "name": "Driveways and patios"
+     "name": "Driveways and patios",
+     "listing": "driveways-and-patios"
     },
     {
-     "name": "Fencing"
+     "name": "Fencing",
+     "listing": "fencing"
+    },
+    {
+     "name": "Garden rooms",
+     "listing": "garden-rooms"
     }
    ]
   },
