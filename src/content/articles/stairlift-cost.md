@@ -1,5 +1,5 @@
 ---
-title: "Stairlift Cost UK 2026: Straight, Curved, Reconditioned and Rental Prices"
+title: "Stairlift Cost UK 2026: How Much Does a Stairlift Cost? Stairlift Prices Guide"
 h1: "Stairlift cost in 2026"
 description: "How much a stairlift costs in 2026: straight, curved, reconditioned and rental stairlift prices, installation, grants, VAT relief and running costs."
 kicker: "Costs"
@@ -47,7 +47,7 @@ A stairlift can let someone keep living safely in their own home when stairs bec
 
 Which? says, as a rough guide, every corner in your staircase doubles the starting price.
 
-## Rental stairlift costs
+## Stairlift rental prices
 
 | Item | Typical cost | Source |
 |---|---|---|
@@ -57,12 +57,22 @@ Which? says, as a rough guide, every corner in your staircase doubles the starti
 
 Which? says installation for a rental usually includes removal at the end, and some suppliers set a minimum term of around three months. Rental suits short term needs, such as recovery after an operation.
 
-## Straight, curved or reconditioned?
+## Straight stairlifts, curved stairlifts or reconditioned?
 
 - **Straight stairlifts** run on a straight rail and suit most single flights of stairs. They are the cheapest and quickest to fit.
 - **Curved stairlifts** have a rail made to fit the exact shape of your stairs, including bends and half landings, so they cost more and take longer to make.
 - **Reconditioned stairlifts** are used straight stairlifts that have been checked, had key parts replaced and been refitted. They usually come with a shorter warranty. Made to measure curved rails are not usually available second hand.
 - **Two straight stairlifts** can sometimes be cheaper than one curved stairlift, if your stairs have two straight flights with a landing between them.
+
+## Buying a stairlift: what to check
+
+- **Free home surveys:** most stairlift companies will visit your home to measure the stairs before quoting
+- **Warranties:** check how long the warranty lasts, what it covers and whether extended warranties are offered
+- **Servicing:** ask what a stairlift service costs each year and whether the first one is included
+- **Callouts:** ask how quickly an engineer can come out and what it costs
+- **Removal:** ask whether the company will take the stairlift away when it is no longer needed
+
+The type of stairlift you need depends on your staircase and the stairlift user. Stannah, Acorn and Handicare are among the best known brands, and many local stairlift companies fit several brands as well as reconditioned models.
 
 ## Stairlift installation
 

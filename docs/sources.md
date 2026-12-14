@@ -188,3 +188,21 @@ Stairlifts:
 - Safes: MyBuilder safe installation: £200 to £900. Checkatrade safe installation: £150 to £2,000, average about £1,100; small safe £150 to £250.
 
 Logos saved: Care Fencing, First 4 Fencing, Hardstone Drives. Letter badges for the rest.
+
+### Week 10 NeuronWriter scores (14 December 2026)
+
+Scored by pasting the built page HTML after one round of boosts (no new prices added in boosts).
+
+| Page | Score |
+|---|---|
+| /trades/fencing/ | 92 |
+| /trades/driveways-and-patios/ | 83 |
+| /trades/garden-rooms/ | 79 |
+| /trades/stairlifts/ | 84 |
+| /trades/fencing/fence-repair/ | 88 |
+| /trades/fencing/gates/ | 81 |
+| /trades/electricians/house-rewiring/ | 80 |
+| /trades/painters-and-decorators/exterior-house-painting/ | 80 |
+| /trades/electricians/hmo-fire-alarms/ | 81 |
+| /trades/locksmiths/safe-installation/ | 84 |
+| /guides/stairlift-cost/ | 72 |
