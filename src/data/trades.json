@@ -132,6 +132,10 @@
     {
      "name": "Garden rooms",
      "listing": "garden-rooms"
+    },
+    {
+     "name": "Groundworks",
+     "listing": "groundworks"
     }
    ]
   },
@@ -179,7 +183,12 @@
      "listing": "self-storage"
     },
     {
-     "name": "Gutter cleaning"
+     "name": "Gutter cleaning",
+     "listing": "gutter-cleaning"
+    },
+    {
+     "name": "Oven cleaning",
+     "listing": "oven-cleaning"
     }
    ]
   },
@@ -213,6 +222,10 @@
     {
      "name": "Basement and cellar waterproofing",
      "listing": "basement-waterproofing"
+    },
+    {
+     "name": "Structural engineers",
+     "listing": "structural-engineers"
     },
     {
      "name": "Drainage"

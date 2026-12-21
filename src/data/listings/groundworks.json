@@ -1,0 +1,125 @@
+{
+  "name": "Groundworks",
+  "title": "Best Groundworks Contractors in Leeds",
+  "slug": "groundworks",
+  "kicker": "OUTDOOR",
+  "intro": "Footings for an extension, new drainage, a retaining wall or levelling a site. Below are 2 groundworks contractors in Leeds with strong Google reviews, what each one does, what groundwork costs and what to ask.",
+  "services_hint": "Footings, drainage, excavation and site clearance",
+  "seo_title": "Groundworks Leeds: 2 Local Groundwork Contractors Compared (2026)",
+  "seo_desc": "Groundworks in Leeds: 2 local groundwork contractors with strong Google reviews. Footings, drainage, excavation and site clearance, 2026 day rates and what to ask.",
+  "h1": "Groundworks in Leeds: 2 local groundwork contractors",
+  "list_label": "groundworks contractors in Leeds",
+  "checks": [
+    "Ask whether the quote covers plant hire, materials and taking away the spoil, or is a day rate only.",
+    "Ask who checks the footings with building control before the concrete goes in.",
+    "Check their public liability insurance, and ask how they find and protect underground pipes and cables."
+  ],
+  "firms": [
+    {
+      "name": "Carthy Contracting",
+      "domain": "carthygroundwork.co.uk",
+      "url": "https://carthygroundwork.co.uk/",
+      "phone": "0113 286 9908",
+      "area": "Swillington, Leeds LS26",
+      "rating": {
+        "score": "4.9",
+        "count": 48,
+        "url": "https://www.google.com/maps/search/?api=1&query=Carthy+Contracting+Limited+Leeds",
+        "read": "21 December 2026"
+      },
+      "claims": [
+        "Carthy Contracting Limited: Companies House 11985574, active since 2019",
+        "Family run, established nearly 40 years, says its website"
+      ],
+      "services": [
+        "Excavation and drainage",
+        "Footings and structural slabs",
+        "Kerbing and block paving",
+        "Tarmac surfacing"
+      ],
+      "why": "A family run groundwork and tarmac contractor in east Leeds that does excavation, drainage, footings and slabs, mainly for larger jobs, car parks and big domestic drives.",
+      "logo": "",
+      "logo_bg": "light"
+    },
+    {
+      "name": "D.S Draincare and Groundworks",
+      "domain": "dsdraincare-leeds.co.uk",
+      "url": "https://dsdraincare-leeds.co.uk/",
+      "phone": "07840 055927",
+      "area": "Morley, Leeds LS27",
+      "rating": {
+        "score": "5.0",
+        "count": 6,
+        "url": "https://www.google.com/maps/search/?api=1&query=D.S+Draincare+and+Groundworks+Leeds",
+        "read": "21 December 2026"
+      },
+      "claims": [
+        "Fully insured, says its website",
+        "Free quotes and most genuine quotes beaten, says its website"
+      ],
+      "services": [
+        "Excavation and foundations",
+        "New drains and drain repairs",
+        "CCTV drain surveys",
+        "Retaining walls and patios"
+      ],
+      "why": "A smaller drainage and groundworks firm in Morley for domestic jobs: site clearance, foundations, new drains, CCTV surveys and retaining walls.",
+      "logo": "",
+      "logo_bg": "light"
+    }
+  ],
+  "guide": [
+    {
+      "h2": "What are groundworks?",
+      "p": [
+        "Groundworks are the jobs done in and on the ground before building starts or to finish outside spaces. For homes in Leeds that usually means digging footings and foundations for an extension, laying new drainage, site clearance, levelling a garden, building retaining walls, and preparing the base for a driveway or patio."
+      ]
+    },
+    {
+      "h2": "How much do groundworks cost?",
+      "p": [
+        "MyBuilder says groundwork contractors typically charge £150 to £360 a day for larger projects. Trade2Base's 2026 guide gives £180 to £300 a day for a sole trader groundworker, £400 to £650 a day for a two person team, £300 to £600 a day for a mini digger with an operator and £100 to £150 per metre for a standard strip foundation. Plant hire, materials and spoil removal are often extra."
+      ]
+    },
+    {
+      "h2": "Groundworks for extensions",
+      "p": [
+        "For an extension, the groundworker digs the footings to the depth set by the structural engineer and building control, pours the concrete, builds up to damp proof course level, connects the drainage and lays the oversite slab. Building control inspects the trenches before the concrete goes in, so ask who books that visit. See our <a href=\"/trades/builders/\">builders in Leeds</a> and <a href=\"/trades/structural-engineers/\">structural engineers in Leeds</a>."
+      ]
+    },
+    {
+      "h2": "Drainage and excavation",
+      "p": [
+        "Groundworks contractors lay new foul and surface water drains, soakaways and channel drainage, and repair collapsed drains. Leeds has a lot of heavy clay, which drains slowly and moves as it wets and dries, so soakaways and foundations need to be designed for it."
+      ]
+    },
+    {
+      "h2": "Site clearance, levelling and retaining walls",
+      "p": [
+        "Site clearance removes old outbuildings, concrete bases, roots and soil so the ground is ready to build on. On a sloping Leeds garden, a retaining wall holds back the soil to make level areas. Large retaining walls may need an engineer's design. For finished surfaces, see our <a href=\"/trades/driveways-and-patios/\">driveway and patio installers</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a groundworker cost per day?",
+      "a": "MyBuilder says £150 to £360 a day. Trade2Base's 2026 guide gives £180 to £300 for a sole trader and £400 to £650 for a two person team."
+    },
+    {
+      "q": "What is included in groundworks?",
+      "a": "Excavation, footings and foundations, drainage, site clearance, levelling and the base for slabs, driveways and patios."
+    },
+    {
+      "q": "Do groundworks need building control?",
+      "a": "Foundations and drainage for an extension or new building do. Building control inspects the footings before concrete is poured."
+    },
+    {
+      "q": "How long do groundworks take for an extension?",
+      "a": "Often one to two weeks for a single storey extension, depending on the ground, the weather and the drainage needed."
+    },
+    {
+      "q": "Who should I hire first, the builder or the groundworker?",
+      "a": "Many builders bring their own groundworkers. If you are managing the job yourself, hire the groundworker once the structural engineer has set the foundation design."
+    }
+  ]
+}

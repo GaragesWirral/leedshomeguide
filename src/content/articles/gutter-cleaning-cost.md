@@ -10,7 +10,7 @@ quick:
   label: "Gutter cleaning, medium semi detached house"
   value: "£100 to £150 plus VAT"
   note: "Checkatrade, May 2026. A small terrace is £50 to £120 plus VAT. Scaffolding, repairs and downpipe clearing cost extra."
-related: "window-cleaners"
+related: "gutter-cleaning"
 sources:
   - name: "Checkatrade: How much does gutter cleaning cost in the UK? 2026 prices (updated May 2026)"
     url: "https://www.checkatrade.com/blog/cost-guides/gutter-cleaning-cost/"

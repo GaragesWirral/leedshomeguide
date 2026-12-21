@@ -59,6 +59,10 @@ export const icons: Record<string, string> = {
   'driveways-and-patios': '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/>',
   'garden-rooms': '<path d="M3 10h18L12 4z"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/>',
   stairlifts: '<path d="M4 20h4v-4h4v-4h4V8h4"/><path d="M9 11h3v3H9z"/>',
+  'gutter-cleaning': '<path d="M3 7h18v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M17 12v6a2 2 0 0 0 2 2"/><path d="M8 15c.8 1 1.2 1.7 1.2 2.3a1.2 1.2 0 0 1-2.4 0c0-.6.4-1.3 1.2-2.3z"/>',
+  'structural-engineers': '<path d="M3 20h18"/><path d="M5 20V9h14v11"/><path d="M5 9l7-5 7 5"/><path d="M9 20v-6l3 3 3-3v6"/>',
+  'oven-cleaning': '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 8h16"/><rect x="7" y="11" width="10" height="7" rx="1"/><path d="M8 5.5h.01M11 5.5h.01"/>',
+  groundworks: '<path d="M3 20h18"/><path d="M5 20v-4h14v4"/><path d="M14 16l2-8 4 1-1.5 7"/><path d="M4 12l4-3 3 3"/>',
 };
 // Coming soon trades, in group order, from trades.json.
 export const comingSoon: string[] = groups.flatMap((g) => g.soon);
