@@ -206,3 +206,42 @@ Scored by pasting the built page HTML after one round of boosts (no new prices a
 | /trades/electricians/hmo-fire-alarms/ | 81 |
 | /trades/locksmiths/safe-installation/ | 84 |
 | /guides/stairlift-cost/ | 72 |
+
+## Week 11 (21 December 2026)
+
+Firms read on Google Maps, Companies House and each firm's own website on 21 December 2026.
+
+### Gutter cleaning
+- TC Gutter Maintenance, 0113 318 4286, Broadway, Horsforth LS18, 5.0 from 77. Website: gutter cleaning, downpipe cleaning, gutter settling and replacement; title says Horsforth. Sole trader or unincorporated (no matching company).
+- Proper Gutter Cleaning, 07517 674465, 90 Woodhouse Hill Road LS10, 5.0 from 59. Website: residential and commercial gutter and exterior cleaning across Yorkshire, upfront pricing, hours Mon to Fri 8:30 to 18:00, Sat 9 to 17, Sun 9 to 12. No matching company.
+- Leeds Gutter Cleaning, 07791 832617, 4.9 from 52. Website: over 24 years cleaning gutters in Leeds, SkyVac gutter vacuum from the ground, fully insured, roof moss removal, jet washing, soffits and fascias. Trades as Mr Cooper. No matching company.
+- Skipped: Starfish Exterior Cleaning (5.0 from 58) because its website did not load.
+
+### Structural engineers
+- Clear Engineering Solutions, 0113 526 4216, 5.0 from 79. Clear Engineering Solutions Ltd, Companies House 10569238, active, incorporated 18 January 2017, 33 Great George St Leeds. Website: wall removal beam design, extensions, loft conversions, underpinning, raft foundations, site visits.
+- Armen Firman Engineering, 0113 873 0047, 95 Magnolia Rd, 5.0 from 53. Armen Firman Engineering Ltd, Companies House 12385558, active, incorporated 3 January 2020. Website: structural design, structural surveys, utility connections, design and build, project management.
+- Simba Consultants, 0113 262 3546, 17 St Martins Avenue LS7, 5.0 from 38. Simba Consultants Limited, Companies House 02817264, active, incorporated 12 May 1993. Website: established 1993, civil and structural engineers and architects.
+
+### Oven cleaning
+- Ovenu Leeds North West, 0113 208 9787, 5.0 from 163. Ovenu franchise page: Dean Chew; covers LS16 to LS21, LS25 to LS29 areas incl. Adel, Horsforth, Moortown, Otley, Ilkley.
+- Alwoodley Oven Cleaners, 07715 814722 (also 0113 226 8830), 63 Main St, 5.0 from 137. Website: mobile dip tank, no caustic chemicals, Agas, Rayburns, ranges, microwaves. No matching company.
+- Shimmer and Shine oven cleaning specialists, 07568 741394, 8 Elm Tree Close, 4.8 from 140. Website prices read 21 December 2026: single oven £50, double £65, range from £95, large extractor £15, large hob £15, standard hob £10, standard extractor £10, microwave £25, fridge or freezer £25, dishwasher £25. Aunt and niece team, not a franchise. Companies House: SHIMMER AND SHINE LTD (Manchester) dissolved, unrelated.
+
+### Groundworks
+- Carthy Contracting, 0113 286 9908 (website), Unit 8B Astley Lane LS26, 4.9 from 48. Carthy Contracting Limited, Companies House 11985574, active, incorporated 8 May 2019. Website: family run, nearly 40 years, groundwork and tarmac surfacing, drainage, excavation, kerbing, slabs and footings.
+- D.S Draincare and Groundworks, 07840 055927, 55 Worrall St (Morley LS27), 5.0 from 6. Website: run by Scott, fully insured, excavation, foundations, new drains, repairs, CCTV surveys, patios, retaining walls. No matching company.
+- Field is thin: most Maps results are commercial civils firms or have few or no reviews, so 2 listed.
+
+### Prices (read 21 December 2026)
+- Structural engineer: Checkatrade structural engineer search page FAQ: basic residential from around £1,000, site visits average £300, reports around £700, complex up to £10,000. MyJobQuote structural engineer (2 November 2026): average £450 per job; load bearing wall £300 to £900; extension £400 to £2,000; loft conversion £600 to £1,800. House Owners Association: £90 to £200 per hour; inspection £175 to £300; report £500 to £2,000.
+- Groundworks: MyBuilder groundworkers page: £150 to £360 a day. Trade2Base groundwork costs UK 2026: sole trader £180 to £300 a day; two person team £400 to £650; mini digger with operator £300 to £600 a day; strip foundation 600mm £100 to £150 per linear metre.
+- Oven cleaning: MyBuilder house cleaning cost (29/10/2026): oven £40 to £80. Shimmer and Shine prices above.
+- Gardener: Checkatrade garden maintenance cost (Updated 04/26, table June 2026): gardener £15 to £40 per hour avg £30; £120 to £320 per day avg £240; grass cutting £15 to £30 avg £25; hedge cutting £15 to £35 avg £25; pruning £15 to £35 avg £25; weeding £15 to £30 avg £25. Checkatrade gardener prices (Updated 03/26): landscape gardener £180 to £280 a day. MyJobQuote hiring a gardener (2 September 2026): £14 to £25 per hour; lawn mowing £25 to £30 per hour; lawn maintenance £20 to £30; hedge trimming £25 to £45; garden clearance £100 to £200 fixed; landscaping £180 to £280 a day. Checkatrade garden clearance (Updated 04/26): about £52.50 an hour or £210 per load.
+- Staircases: Checkatrade new staircase cost: £1,500 to £4,000, average £2,750; straight about £1,125. Checkatrade staircase renovation: carpenter £200 a day; spindles £30 to £150; handrail £40 to £120. MyJobQuote new staircase (17 September 2026): average £1,550, about 3 days; straight one storey softwood £950 over 2 days.
+- Stump grinding: MyBuilder tree stump removal: small up to 30cm £40 to £120; medium 30 to 60cm £120 to £250; large £235 to £500 plus. Checkatrade stump grinding in Harrogate: £140 to £267, average £190.
+- Bed bugs: Checkatrade pest control cost (see the pest control line above): bed bugs £100 to £280 avg £190; heat up to 3 beds £1,000 to £1,500 avg £1,200.
+- Mould removal: Checkatrade mould removal near me: £25 to £35 per hour avg £30; per room £200 to £400 avg £300; inspection £50 to £300 avg £100; whole house £1,200. Checkatrade mould control local page: £700 to £3,000 full property remediation.
+- Awnings: Checkatrade awning installation cost (last updated 25 May 2022): retractable awning supplied and fitted £550 to £10,000, average £5,275.
+- Tree surveys: PlanWatch tree survey cost (updated 11 July 2026): basic BS5837 small domestic £295 to £760; full planning package £400 to £1,500 plus; turnaround one to two weeks. Arbtech BS5837 tree survey: from £349. Checkatrade tree removal (as above): tree surveyor £300 to £420.
+
+No logos saved this week. Letter badges for all.
