@@ -245,3 +245,21 @@ Firms read on Google Maps, Companies House and each firm's own website on 21 Dec
 - Tree surveys: PlanWatch tree survey cost (updated 11 July 2026): basic BS5837 small domestic £295 to £760; full planning package £400 to £1,500 plus; turnaround one to two weeks. Arbtech BS5837 tree survey: from £349. Checkatrade tree removal (as above): tree surveyor £300 to £420.
 
 No logos saved this week. Letter badges for all.
+
+### Week 11 NeuronWriter scores (21 December 2026)
+
+Scored by pasting the built page HTML after one round of boosts (no new prices added in boosts). Bed bug treatment scored 60 first (its results page is mostly general pest control firms), then 78 after a second boost.
+
+| Page | Score |
+|---|---|
+| /trades/gutter-cleaning/ | 98 |
+| /trades/structural-engineers/ | 96 |
+| /trades/oven-cleaning/ | 93 |
+| /trades/groundworks/ | 96 |
+| /trades/joiners/staircases/ | 89 |
+| /trades/tree-surgeons/stump-grinding/ | 92 |
+| /trades/pest-control/bed-bug-treatment/ | 78 |
+| /trades/damp-proofing/mould-removal/ | 82 |
+| /trades/blinds/awnings/ | 89 |
+| /trades/tree-surgeons/tree-surveys-for-planning/ | 80 |
+| /guides/gardener-cost/ | 88 |
