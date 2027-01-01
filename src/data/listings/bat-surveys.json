@@ -1,0 +1,125 @@
+{
+  "name": "Bat surveys",
+  "title": "Bat Surveys in Leeds",
+  "slug": "bat-surveys",
+  "kicker": "SPECIALIST SERVICES",
+  "intro": "Leeds City Council has asked for a bat survey for your loft conversion, barn conversion or demolition. Below are 2 ecology consultants with offices in Leeds that carry out bat surveys, what a bat survey costs and how the process works.",
+  "services_hint": "Preliminary roost assessments and emergence surveys",
+  "seo_title": "Bat Survey Leeds: 2 Leeds Ecology Consultants for Bat Surveys (2026)",
+  "seo_desc": "Bat surveys in Leeds: 2 ecology consultants with Leeds offices. Preliminary roost assessments, emergence surveys, bat licences, 2026 costs and when Leeds City Council asks for one.",
+  "h1": "Bat surveys in Leeds: 2 local ecology consultants",
+  "list_label": "bat survey consultants in Leeds",
+  "checks": [
+    "Ask whether the surveyor holds a Natural England bat licence and whether the firm's ecologists are members of CIEEM.",
+    "Ask what the fixed price includes: the site visit, the report, any travel and VAT.",
+    "If further surveys may be needed, ask for the dates now. Emergence surveys can only be done in the summer months."
+  ],
+  "firms": [
+    {
+      "name": "Brooks Ecological",
+      "domain": "brooks-ecological.co.uk",
+      "url": "https://www.brooks-ecological.co.uk/",
+      "phone": "01943 884451",
+      "area": "Guiseley, Leeds LS20",
+      "rating": {
+        "score": "5.0",
+        "count": 2,
+        "url": "https://www.google.com/maps/search/?api=1&query=Brooks+Ecological+Guiseley",
+        "read": "1 January 2027"
+      },
+      "claims": [
+        "Brooks Ecological Ltd: Companies House 05351418, active since 2005",
+        "CIEEM qualified ecologists, plus arboriculture and landscape teams, says its website"
+      ],
+      "services": [
+        "Bat surveys",
+        "Preliminary ecological appraisals",
+        "Tree surveys",
+        "Landscape design"
+      ],
+      "why": "A Guiseley ecology consultancy with its head office in Leeds, offering bat surveys alongside tree surveys and landscape design, which helps when a planning application needs all three.",
+      "logo": "",
+      "logo_bg": "light"
+    },
+    {
+      "name": "Thomson Environmental Consultants",
+      "domain": "thomsonec.com",
+      "url": "https://www.thomsonec.com/",
+      "phone": "0113 518 2121",
+      "area": "Leeds LS15",
+      "rating": {
+        "score": "5.0",
+        "count": 2,
+        "url": "https://www.google.com/maps/search/?api=1&query=Thomson+Environmental+Consultants+Leeds",
+        "read": "1 January 2027"
+      },
+      "claims": [
+        "Thomson Environmental Consultants Limited: Companies House 04477751, active since 2002",
+        "Has a Leeds office at Carrwood Park, says its website",
+        "Prepares European Protected Species licences for bats, says its website"
+      ],
+      "services": [
+        "Bat surveys",
+        "Bat licences",
+        "Ecological assessments"
+      ],
+      "why": "A national environmental consultancy with a Leeds office, better suited to larger projects or sites that are likely to need a bat licence.",
+      "logo": "",
+      "logo_bg": "light"
+    }
+  ],
+  "guide": [
+    {
+      "h2": "When do you need a bat survey?",
+      "p": [
+        "All UK bats and their roosts are protected by law. Leeds City Council may ask for a bat survey with a planning application when work affects a place where bats could roost: loft conversions, roof alterations, barn and outbuilding conversions, demolitions, and work to old stone buildings or large trees. The council's validation checklist says when a survey is needed. An application can be held up without one."
+      ]
+    },
+    {
+      "h2": "How much does a bat survey cost?",
+      "p": [
+        "Checkatrade's guide puts the average preliminary roost assessment at about £500 and a phase 2 survey at about £900. Arbtech, a national consultancy, publishes preliminary roost assessments from £299 plus VAT. Homebuilding and Renovating says a preliminary survey is typically £500 and a full bat survey £1,000 or more, with costs rising further if mitigation or a licence is needed."
+      ]
+    },
+    {
+      "h2": "Preliminary roost assessment",
+      "p": [
+        "A preliminary roost assessment, also called a scoping survey or phase 1 bat survey, is a daytime inspection of the building inside and out, looking for bats, droppings, feeding remains and gaps where bats could get in. It can be done at any time of year. If the building has negligible potential for bats, the report usually ends there."
+      ]
+    },
+    {
+      "h2": "Emergence and re entry surveys",
+      "p": [
+        "If the first survey finds bats or roosting potential, the ecologist will watch the building at dusk or dawn to see bats leaving or returning. These surveys can only be done in the bat active season, usually from May to September, so a planning application can be delayed by months if the first survey is left late. One to three visits are normally needed, depending on the level of risk."
+      ]
+    },
+    {
+      "h2": "Bat licences and mitigation",
+      "p": [
+        "If bats are using the building and the work will affect the roost, you will usually need a licence from Natural England before work starts. The ecologist will design mitigation, such as bat boxes, access tiles or timing the work around the season, and apply for the licence once planning permission is granted."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a bat survey cost in Leeds?",
+      "a": "Checkatrade puts the average preliminary roost assessment at about £500 and a phase 2 survey at about £900."
+    },
+    {
+      "q": "When can bat surveys be done?",
+      "a": "A preliminary roost assessment can be done at any time of year. Emergence surveys are usually done between May and September."
+    },
+    {
+      "q": "Do I need a bat survey for a loft conversion?",
+      "a": "Leeds City Council may ask for one if the roof could be used by bats, especially in older houses, near woodland or near water."
+    },
+    {
+      "q": "How long does a bat survey take?",
+      "a": "The site visit for a preliminary roost assessment usually takes a few hours. Reports often come back within a week or two."
+    },
+    {
+      "q": "What happens if bats are found?",
+      "a": "Work can usually still go ahead, but you may need a Natural England licence and mitigation such as bat boxes or timing the work to avoid the season."
+    }
+  ]
+}
