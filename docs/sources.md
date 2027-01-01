@@ -263,3 +263,44 @@ Scored by pasting the built page HTML after one round of boosts (no new prices a
 | /trades/blinds/awnings/ | 89 |
 | /trades/tree-surgeons/tree-surveys-for-planning/ | 80 |
 | /guides/gardener-cost/ | 88 |
+
+## Week 12 (1 January 2027)
+
+Firms read on Google Maps, Companies House and each firm's own website on 1 January 2027.
+
+### Chimney sweeps
+- Gallagher's Sweep and Shine, 07729 691891, 2 Albany Rd, 5.0 from 190. Website (gallagherssweepandshine.co.uk): power rotary brush plus rods, nest removal, fire bricks, door and glass seals, CO alarms, window cleaning; suggests multi fuel stoves swept twice a year. No matching company.
+- Col the Sweep, 07422 365700, 60 Manston Cres LS15, 5.0 from 131. Website: Guild certified, fully insured, covers Leeds, Harrogate, Wakefield, York. Prices page read 1 January 2027, including VAT: open fire with masonry chimney £65, stove with liner £65, stove with no liner £85, CCTV inspection added to a sweep £35.
+- Case Clean & Sweep, 07720 212613, 5.0 from 130. Case Clean & Sweep Limited, Companies House 14539988, active, incorporated 14 December 2022 (registered office Conyngham Hall, Knaresborough). Website: HETAS registered, Guild of Master Chimney Sweeps member, established 2018, sweeps from £65 plus VAT, chimney repairs, lining, stoves, fireplaces.
+
+### Conservatories
+- Select Products (Double Glazing Leeds), 0113 257 8933, 57 Rodley Ln LS13, 4.7 from 74. Website: family run, over 23 years, 10 year insurance backed guarantee through HomePro, conservatories, solid and replacement conservatory roofs, verandas. Companies House: SELECT PRODUCTS LIMITED 02964471 is in Brecon, not matched.
+- Yorkshire Windows, 0800 043 4536, Units D and E Union Works, Leathley Rd LS10, 4.4 from 158. Website: FENSA registered, makes own windows, factory showroom next to Costco Leeds, 10 year guarantee, tiled conservatory roofs, conservatory roof repairs, over 30 years experience. Company not matched.
+- Kingfisher Windows, 0113 285 4985, Unit T Gildersome Spur, 4.4 from 117. Website: over 30 years experience, showroom, windows, doors, conservatories across Yorkshire. Company not matched (Kingfisher Windows Ltd 15243532 is in Hayes).
+- Skipped: Comfy Conservatories (5.0 from 28) is a conservatory roof insulation fitter, not a conservatory builder.
+
+### Garage doors
+- ABi Doors, 0808 531 0991, 159 to 163 Buslingthorpe Ln LS7, 4.9 from 301. A.B.I. Garage Doors Limited, Companies House 02441095, active, incorporated 8 November 1989. Website: family run, over 30 years, showroom, garage doors, front doors, awnings, "Approved by Which? Trusted Traders".
+- Wiltons Garage Doors, 07836 723821 (Leeds line 0113 283 9624), 5 Shield Cl, 5.0 from 56. Website: family owned, established over 30 years, up and over and sectional doors, remote control systems, repair of all makes, emergency repairs, discounts for OAPs. No matching company.
+- Bramley Garage Doors, 0113 253 9734, Britannia Rd, 4.9 from 45 (website shows 4.9 from 43). Website: supply, fit and repair across Leeds and West Yorkshire. No matching company (Bramley Garage Ltd LS13 is a different business name, not matched).
+
+### Bat surveys
+- Brooks Ecological, 01943 884451, Unit A, 1 Station Road, Guiseley LS20 8BX, 5.0 from 2. Brooks Ecological Ltd, Companies House 05351418, active, incorporated 3 February 2005 (number matches website footer). Website: CIEEM qualified consultants, ecology, arboriculture and landscape, bat surveys. Brooks Ecological Group Limited 15551039 is dissolved and is a different company.
+- Thomson Environmental Consultants, Leeds office, 0113 518 2121, Carrwood Park, Selby Road LS15 4LG, 5.0 from 2. Thomson Environmental Consultants Limited, Companies House 04477751, active, incorporated 4 July 2002. Website: EPS licences for bats.
+- Field is thin: The Bat Surveyor (4.7 from 31) and Bat Survey For Planning are Derbyshire based. Other West Yorkshire results had 0 to 3 reviews. 2 listed.
+
+### Prices (read 1 January 2027)
+- Chimney sweep: MyJobQuote chimney sweeping (last updated 20 October 2026): average £105; most £80 to £150; open fire £80 to £120; unlined £30 to £60 more. Checkatrade chimney sweep guide and near me page: average around £110.
+- Conservatory: Checkatrade conservatory cost (updated 04/26), 3.5m x 3.5m: lean to uPVC £9,000 to £11,500 avg £10,250; lean to wood £12,750 to £14,250 avg £13,500; Victorian uPVC £12,000 to £13,500 avg £12,750; Victorian wood £16,000 to £17,500 avg £16,750; 16m² orangery about £32,500; roof replacement about £10,000.
+- Conservatory roof: Checkatrade conservatory roof replacement (updated 03/26): average about £10,000, £6,300 small polycarbonate to £18,225 plus large glass; per m² polycarbonate £400 to £800 avg £600, glass £600 to £1,200 avg £900, tile £600 to £900 avg £750.
+- Garage doors: Checkatrade garage door replacement (last updated 2 July 2025, table June 2025): £1,245 to £4,000 installed; single steel sectional £1,000, double £1,800; replacement door £895 to £2,500; labour £350 to £650 (Checkatrade new garage door planning guide). Checkatrade electric garage door installation UK search page: £1,252 to £2,142, average £1,626.
+- Garage door repair: Checkatrade garage door repair cost (updated 05/26): £40 to £120 avg £80; spring £50 to £100 avg £75, plus VAT. Checkatrade emergency garage door service UK search page: £115 to £198 avg £149. Checkatrade repair search page: door over 15 to 20 years old, replacement may be better value.
+- Bat surveys: Checkatrade bat survey cost (last updated 26 November 2024): PRA average £500, phase 2 around £900. Arbtech scoping survey page: PRA from £299 plus VAT (another Arbtech page says from £399). Homebuilding and Renovating bat surveys: preliminary typically £500, full £1,000 plus.
+- Consumer unit: Checkatrade consumer unit replacement (updated 02/26): about £485 for a populated 10 way RCBO unit including installation; remove fuse box £75; electrical inspection £210; electrician £45 an hour. MyJobQuote replace a fuse box (last updated 2 November 2026): average £525; 6 way £350 to £500; 10 way £480 to £640; 12 way £610 to £850; 4 to 8 hours.
+- Gas safety certificate: Checkatrade gas safety certificate (last updated 2 July 2025): £60 to £90; extra appliances £10 to £15. Less.co.uk gas safety certificate cost (updated 23 November 2026, 61 firms): about £90, most £70 to £110 including VAT.
+- Resin garage floors: Checkatrade resin floor cost (2025): basic resin coating £20 to £60 per m² avg £40; epoxy £60 to £130 avg £100; preparation £5 to £20 avg £15. MyBuilder epoxy floor cost: £30 to £150 per m² fully installed. Liberty Floor Solutions epoxy garage floor guide (2026): single garage £1,300 to £1,400; double £1,500 to £1,700.
+- Pergolas: MyJobQuote pergola installation (last updated 14 October 2026): average £1,500 to £2,000, 1 to 3 days. Airtasker pergola cost guide: £1,000 to £4,000, median £2,500.
+- Plastering: Checkatrade cost to plaster a room (updated 06/26): small 9m² room about £1,100, large 18m² about £1,900; skim £24 per m²; plasterer labour £300 a day; small crack repair £200. Checkatrade skim a room (June 2026): small £378 to £496 (£440); medium £430 to £550 (£480); ceiling small £200 to £350 (£275), medium £280 to £440 (£360), large £425 to £725 (£575). Checkatrade plastering UK search page: average £472, £300 to £767; small skim 6 to 12 hours, whole room 2 to 3 days.
+- Man and van: Checkatrade man van prices (updated 05/26): 1 man £35 to £93 avg £64; 2 men £50 to £105 avg £78; 3 men £68 to £120 avg £94 per hour. Checkatrade house removal costs (updated 04/26): two person team £50 to £80 an hour; standard local move £500 to £700; long distance add about £35 an hour and £1.50 a mile; two hour minimum often applies. Compare The Man and Van (updated 31 March 2026): small van driver only £30 to £50 an hour, £240 to £400 a day; medium van £30 to £60, £300 to £550 a day; Luton with help £90 to £200, £720 plus. MyBuilder: around £50 an hour.
+
+No logos saved this week. Letter badges for all.

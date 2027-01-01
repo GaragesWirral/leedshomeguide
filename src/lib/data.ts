@@ -63,6 +63,10 @@ export const icons: Record<string, string> = {
   'structural-engineers': '<path d="M3 20h18"/><path d="M5 20V9h14v11"/><path d="M5 9l7-5 7 5"/><path d="M9 20v-6l3 3 3-3v6"/>',
   'oven-cleaning': '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 8h16"/><rect x="7" y="11" width="10" height="7" rx="1"/><path d="M8 5.5h.01M11 5.5h.01"/>',
   groundworks: '<path d="M3 20h18"/><path d="M5 20v-4h14v4"/><path d="M14 16l2-8 4 1-1.5 7"/><path d="M4 12l4-3 3 3"/>',
+  'chimney-sweeps': '<path d="M3 21h18"/><path d="M6 21V10l6-5 6 5v11"/><path d="M15 7V3h3v6.5"/><path d="M10 21v-5h4v5"/>',
+  conservatories: '<path d="M3 20h18"/><path d="M4 20V11l8-6 8 6v9"/><path d="M12 5v15"/><path d="M4 14h16"/><path d="M8 8v12M16 8v12"/>',
+  'garage-doors': '<path d="M3 21V9l9-6 9 6v12"/><path d="M6 21V12h12v9"/><path d="M6 15h12M6 18h12"/>',
+  'bat-surveys': '<path d="M12 7c-1 0-1.5.8-1.5 1.5L9 8c-1.5 1-4 1-6 0 1 2 1 4 0 6 2-.5 3.5 0 5 1.5 1-1 2.5-1.5 4-1.5s3 .5 4 1.5c1.5-1.5 3-2 5-1.5-1-2-1-4 0-6-2 1-4.5 1-6 0l-1.5.5C13.5 7.8 13 7 12 7z"/>',
 };
 // Coming soon trades, in group order, from trades.json.
 export const comingSoon: string[] = groups.flatMap((g) => g.soon);
