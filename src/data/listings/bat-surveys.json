@@ -5,7 +5,7 @@
   "kicker": "SPECIALIST SERVICES",
   "intro": "Leeds City Council has asked for a bat survey for your loft conversion, barn conversion or demolition. Below are 2 ecology consultants with offices in Leeds that carry out bat surveys, what a bat survey costs and how the process works.",
   "services_hint": "Preliminary roost assessments and emergence surveys",
-  "seo_title": "Bat Survey Leeds: 2 Leeds Ecology Consultants for Bat Surveys (2026)",
+  "seo_title": "Bat Survey Leeds: Bat Surveys for Planning in Leeds and West Yorkshire (2026)",
   "seo_desc": "Bat surveys in Leeds: 2 ecology consultants with Leeds offices. Preliminary roost assessments, emergence surveys, bat licences, 2026 costs and when Leeds City Council asks for one.",
   "h1": "Bat surveys in Leeds: 2 local ecology consultants",
   "list_label": "bat survey consultants in Leeds",
@@ -70,7 +70,7 @@
   ],
   "guide": [
     {
-      "h2": "When do you need a bat survey?",
+      "h2": "Bat surveys for planning permission in Leeds",
       "p": [
         "All UK bats and their roosts are protected by law. Leeds City Council may ask for a bat survey with a planning application when work affects a place where bats could roost: loft conversions, roof alterations, barn and outbuilding conversions, demolitions, and work to old stone buildings or large trees. The council's validation checklist says when a survey is needed. An application can be held up without one."
       ]
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "h2": "Emergence and re entry surveys",
+      "h2": "Bat activity: emergence and re entry surveys",
       "p": [
         "If the first survey finds bats or roosting potential, the ecologist will watch the building at dusk or dawn to see bats leaving or returning. These surveys can only be done in the bat active season, usually from May to September, so a planning application can be delayed by months if the first survey is left late. One to three visits are normally needed, depending on the level of risk."
       ]
@@ -97,6 +97,13 @@
       "h2": "Bat licences and mitigation",
       "p": [
         "If bats are using the building and the work will affect the roost, you will usually need a licence from Natural England before work starts. The ecologist will design mitigation, such as bat boxes, access tiles or timing the work around the season, and apply for the licence once planning permission is granted."
+      ]
+    },
+    {
+      "h2": "Bats, habitats and the law in West Yorkshire",
+      "p": [
+        "All bat species in the UK are protected under the Conservation of Habitats and Species Regulations 2017 and the Wildlife and Countryside Act 1981. It is an offence to disturb bats or damage or destroy bat roosts, even if the bats are not there at the time. That is why the local planning authority needs evidence from a bat survey before it can approve work that may affect a roost.",
+        "Leeds City Council's biodiversity and planning pages explain what to consider when planning a development that may affect protected species and designated sites. The West Yorkshire Ecology Service publishes bats and birds guidance for developers, and the West Yorkshire Bat Group can help if you find a grounded or injured bat. For proposed development sites with ponds, hedgerows or woodland, an ecological consultant may also recommend a wider ecology survey of habitats."
       ]
     }
   ],
@@ -120,6 +127,10 @@
     {
       "q": "What happens if bats are found?",
       "a": "Work can usually still go ahead, but you may need a Natural England licence and mitigation such as bat boxes or timing the work to avoid the season."
+    },
+    {
+      "q": "Can I do a bat survey myself?",
+      "a": "Not for planning. Leeds City Council expects a survey by a qualified ecologist, and handling or disturbing bats needs a licence."
     }
   ]
 }

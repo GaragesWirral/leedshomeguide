@@ -5,7 +5,7 @@
   "kicker": "SPECIALIST SERVICES",
   "intro": "A log burner that needs its yearly sweep, an open fire you want to use again, or birds nesting in the chimney pot. Below are 3 chimney sweeps in Leeds with strong Google reviews, what each one does, what a chimney sweep costs and what to ask.",
   "services_hint": "Chimney sweeping, stove servicing and nest removal",
-  "seo_title": "Chimney Sweep Leeds: 3 Local Chimney Sweeps Compared (2026)",
+  "seo_title": "Chimney Sweep Leeds: 3 Chimney Sweeps in Leeds and West Yorkshire (2026)",
   "seo_desc": "Chimney sweeps in Leeds: 3 local sweeps with strong Google reviews. Open fires, log burners and stoves, bird nest removal, sweep certificates, 2026 prices and what to ask.",
   "h1": "Chimney sweeps in Leeds: 3 local sweeps",
   "list_label": "chimney sweeps in Leeds",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "h2": "What happens during a chimney sweep",
+      "h2": "Chimney sweep services: what happens during a sweep",
       "ul": [
         "The fireplace or stove is sheeted off and a vacuum set up to catch soot",
         "The flue is swept with rods and brushes or a power rotary brush",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "h2": "Log burners and stoves",
+      "h2": "Log burners, stoves and stove installation",
       "p": [
         "A stove with a flue liner is usually swept from below through the stove. An unlined stove needs an access hatch to remove the soot, which takes longer and costs more. A good sweep will also check the door rope, glass seals and fire bricks. For a new stove or liner, see our <a href=\"/trades/stove-installers/\">stove installers in Leeds</a>."
       ]
@@ -131,9 +131,16 @@
       ]
     },
     {
-      "h2": "Chimney repairs and smoke in the room",
+      "h2": "Chimney lining, repairs and smoke testing",
       "p": [
         "If smoke comes into the room, or tar and damp stains appear on chimney breast walls, the chimney may need more than a sweep. A CCTV inspection shows the inside of the flue. For cracked pots, loose flaunching or repointing, see our <a href=\"/trades/roofers/\">roofers in Leeds</a>."
+      ]
+    },
+    {
+      "h2": "Finding local chimney sweeps in Leeds and West Yorkshire",
+      "p": [
+        "Regular chimney maintenance keeps soot buildup and blockages from becoming a fire hazard, and helps fumes from solid fuel, wood burning stoves and gas fires leave the house safely. Professional chimney sweeping also improves how well a fire draws and how much heat you get from it.",
+        "Look for a sweep who is a member of the National Association of Chimney Sweeps (NACS), the Guild of Master Chimney Sweeps or APICS, or who is HETAS registered. Members are trained, fully insured and issue a certificate after each sweep. Many sweeps also fit cowls and bird guards, replace chimney pots with a roofer, and cover the surrounding areas of West Yorkshire such as Castleford, Wakefield and Bradford."
       ]
     }
   ],
@@ -157,6 +164,10 @@
     {
       "q": "Do I need a chimney sweep certificate?",
       "a": "Many home insurers ask for proof that the chimney has been swept. Keep the certificate your sweep gives you."
+    },
+    {
+      "q": "Can I sweep my own chimney?",
+      "a": "You can, but most insurers and stove makers expect a professional sweep and a certificate. A sweep also checks the flue and spots problems you might miss."
     }
   ]
 }
