@@ -1,5 +1,5 @@
 ---
-title: "Man and Van Cost UK 2026: Hourly Rates for 1, 2 and 3 Movers"
+title: "Man and Van Cost UK 2026: How Much Does a Man and Van Cost? Prices and Quotes"
 h1: "Man and van cost in 2026: hourly rates and day rates"
 description: "How much a man and van costs in 2026: hourly rates for one, two and three movers, half and full day prices, minimum charges, and what affects the price."
 kicker: "Costs"
@@ -37,7 +37,7 @@ faqs:
 
 A man and van is a flexible, lower cost way to move a flat, a few rooms of furniture or a single large item. This guide sets out what a man and van costs in 2026, by the hour and by the day, using Checkatrade and other UK price guides.
 
-## How much does a man and van cost?
+## Man and van prices: hourly rate across the UK
 
 | Service | Typical cost per hour | Average |
 |---|---|---|
@@ -47,7 +47,7 @@ A man and van is a flexible, lower cost way to move a flat, a few rooms of furni
 
 Source: Checkatrade, May 2026. Checkatrade's figures are ballpark averages. MyBuilder puts a typical man with a van at around £50 an hour.
 
-## Half day and full day prices
+## Half day, full day and van size prices
 
 Compare The Man and Van's March 2026 guide gives £30 to £50 an hour, or £240 to £400 for a full day, for a small van and driver only. A medium van for a simple local move is about £30 to £60 an hour, or £300 to £550 a day. A Luton van with extra help costs £90 to £200 an hour, or from about £720 a day. Many firms offer a lower rate for a half or full day booking than for a few hours.
 
@@ -61,6 +61,12 @@ Compare The Man and Van's March 2026 guide gives £30 to £50 an hour, or £240 
 - **Day and time:** weekends, evenings and the end of the month are busier
 - **Extras:** packing, dismantling furniture, materials and storage
 
+## What is usually included in a man and van quote?
+
+A typical man and van service includes the van, the driver, fuel for a local job, help to load and unload, and basic blankets and straps to protect furniture. Some firms charge by the hour, some by the mile for long trips, and some give a fixed price based on your item list. Extras can include a second mover, waiting time, flights of stairs, dismantling a bed or sofa, packing materials and congestion or parking charges.
+
+For smaller jobs, such as moving a sofa, collecting a single item or a small removal from a flat, a medium van with one driver is usually enough. For a larger load, choose the right van size, such as a large van or a Luton, so everything goes in one trip. Prices in London are usually higher than in the rest of the UK.
+
 ## Minimum charges and mileage
 
 Checkatrade says removal firms often have a two hour minimum charge for man and van moves. For longer distance moves, Checkatrade suggests adding around £35 an hour and £1.50 a mile to get a ballpark price. Ask whether the clock starts when the van leaves the depot or when it arrives at your door.
@@ -69,7 +75,7 @@ Checkatrade says removal firms often have a two hour minimum charge for man and 
 
 A man and van suits student moves, flats, single items, eBay collections and small office moves. For a full house move with lots of furniture and boxes, a removal company can pack, move and unpack in one go. Checkatrade puts a standard local house move at £500 to £700. See our [removals cost guide](/guides/removals-cost/) to compare.
 
-## Tips for hiring a man and van
+## How to get a man and van quote and save money
 
 - Give an accurate list of what needs moving, including large items and boxes
 - Tell them about stairs, lifts and parking at both addresses

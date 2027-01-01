@@ -304,3 +304,23 @@ Firms read on Google Maps, Companies House and each firm's own website on 1 Janu
 - Man and van: Checkatrade man van prices (updated 05/26): 1 man £35 to £93 avg £64; 2 men £50 to £105 avg £78; 3 men £68 to £120 avg £94 per hour. Checkatrade house removal costs (updated 04/26): two person team £50 to £80 an hour; standard local move £500 to £700; long distance add about £35 an hour and £1.50 a mile; two hour minimum often applies. Compare The Man and Van (updated 31 March 2026): small van driver only £30 to £50 an hour, £240 to £400 a day; medium van £30 to £60, £300 to £550 a day; Luton with help £90 to £200, £720 plus. MyBuilder: around £50 an hour.
 
 No logos saved this week. Letter badges for all.
+
+### Week 12 NeuronWriter scores (1 January 2027)
+
+Scored by pasting the built page HTML after one round of boosts (no new prices added in boosts).
+
+| Page | Score |
+|---|---|
+| /trades/chimney-sweeps/ | 92 |
+| /trades/conservatories/ | 87 |
+| /trades/garage-doors/ | 83 |
+| /trades/bat-surveys/ | 90 |
+| /trades/garage-doors/garage-door-repair/ | 83 |
+| /trades/electricians/consumer-unit-replacement/ | 80 |
+| /trades/gas-engineers/gas-safety-certificate/ | 87 |
+| /trades/conservatories/conservatory-roof-replacement/ | 81 |
+| /trades/flooring-fitters/resin-garage-floors/ | 81 |
+| /trades/garden-rooms/pergolas-verandas-and-patio-canopies/ | 85 |
+| /guides/conservatory-cost/ | 84 |
+| /guides/plastering-cost/ | 81 |
+| /guides/man-and-van-cost/ | 84 |

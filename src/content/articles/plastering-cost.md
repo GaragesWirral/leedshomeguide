@@ -1,5 +1,5 @@
 ---
-title: "Plastering Cost UK 2026: Cost to Plaster a Room, Skim Walls and Ceilings"
+title: "Plastering Cost UK 2026: Cost to Plaster a Room UK, Room Plastering Costs and Plasterer Rates"
 h1: "Plastering cost in 2026: rooms, walls and ceilings"
 description: "How much plastering costs in 2026: cost to plaster or skim a room, ceilings, price per m2, a plasterer's day rate, and what affects the price."
 kicker: "Costs"
@@ -37,7 +37,7 @@ faqs:
 
 Plastering gives walls and ceilings a smooth, flat finish ready for painting. This guide sets out what plastering costs in 2026, from skimming a wall to replastering a whole room, using Checkatrade's latest figures.
 
-## How much does plastering cost?
+## Room plastering costs: average cost to plaster a room
 
 | Plastering job | Typical cost | Average |
 |---|---|---|
@@ -54,6 +54,16 @@ Plastering gives walls and ceilings a smooth, flat finish ready for painting. Th
 
 Source: Checkatrade, June 2026. Figures are ballpark averages and may be quoted plus VAT. Checkatrade's search pages put the average plastering job across the UK at about £472, with most jobs between £300 and £767.
 
+## Plastering cost per m² and plasterer day rates
+
+Checkatrade gives an average of £24 per m² to skim a wall, and a plasterer's day rate of about £300. Most plasterers price a full room as a fixed quote based on the room dimensions, but smaller jobs may be charged at a day rate. Checkatrade says skimming a whole room usually takes 2 to 3 days, with longer for a large room, a ceiling or extra preparation.
+
+For a typical room, the cost per square metre is lower for larger areas because setting up and cleaning away takes the same time. Wet plastering from scratch costs more than a skim coat because it needs a backing coat and more time to dry. Specialist finishes, such as Venetian plaster, cost significantly more.
+
+## Plastering a ceiling
+
+Ceilings are slower to plaster than walls. Checkatrade gives £200 to £350 to skim a small ceiling, £280 to £440 for a medium ceiling and £425 to £725 for a large ceiling. Cracked or sagging ceilings may need new plasterboard first, which adds to the cost.
+
 ## Skimming or full replastering?
 
 - **Skimming:** a thin finishing coat of plaster, usually 2mm to 3mm, over walls that are sound but rough, patched or painted. It is the cheapest and quickest option.
@@ -61,7 +71,7 @@ Source: Checkatrade, June 2026. Figures are ballpark averages and may be quoted 
 - **Plasterboarding and skimming:** new plasterboard is fixed to the wall or ceiling and skimmed. It is common for ceilings with cracks or old Artex.
 - **Dot and dab:** plasterboard stuck to brick walls with adhesive, a quick way to get flat walls.
 
-## What affects the cost of plastering?
+## Plastering cost breakdown: what affects the price?
 
 - **Room size:** more wall and ceiling area means more labour and materials
 - **Wall condition:** cracks, loose plaster or damp need repairs before plastering
@@ -83,7 +93,7 @@ Many older Leeds terraces have solid stone or brick walls that need to breathe. 
 
 Checkatrade's search pages say a small wall or ceiling skim takes 6 to 12 hours, and skimming a whole room takes 2 to 3 days. New plaster usually needs several days to dry before painting.
 
-## Tips for hiring a plasterer
+## Plastering quotes: tips for hiring a plasterer
 
 - Ask for a written quote that lists the rooms and the type of work
 - Ask whether the price includes preparation, materials, beads and waste removal

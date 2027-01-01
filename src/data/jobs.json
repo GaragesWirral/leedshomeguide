@@ -4010,7 +4010,7 @@
    "trade": "garage-doors",
    "slug": "garage-door-repair",
    "name": "Garage door repair",
-   "title": "Garage Door Repair Leeds: Springs, Cables, Motors and Costs (2026)",
+   "title": "Garage Door Repair Leeds: Garage Door Repairs in Leeds, Springs, Cables and Costs (2026)",
    "description": "Garage door repair in Leeds: 2026 costs for springs, cables, rollers and electric motors, emergency call outs, common faults and when to replace the door instead.",
    "h1": "Garage door repair in Leeds",
    "intro": "A garage door that will not open, a snapped spring, a cable off its drum or an electric door that has stopped responding. Here is what garage door repairs cost in Leeds in 2026, the most common faults and when a new door makes more sense.",
@@ -4022,7 +4022,7 @@
      ]
     },
     {
-     "h2": "Common garage door faults",
+     "h2": "Common faults: garage door stuck, snapped cables and springs",
      "ul": [
       "Broken springs or tension rods: the door feels very heavy or will not stay up",
       "Snapped or slipped cables on roller and sectional doors",
@@ -4039,7 +4039,7 @@
      ]
     },
     {
-     "h2": "Electric garage door repair",
+     "h2": "Electric garage doors, motors and remote controls",
      "p": [
       "If an electric door stops working, check the remote batteries, the power supply and that nothing is blocking the safety sensors. If that does not help, an engineer can test the motor, the control board and the limit settings. Many motors can be repaired, or replaced without changing the whole door."
      ]
@@ -4054,6 +4054,13 @@
      "h2": "Emergency garage door repairs",
      "p": [
       "If the door is stuck open and the garage cannot be locked, or a car is trapped inside, ask for an emergency call out. Some Leeds garage door firms, including Wiltons Garage Doors, say on their websites that they offer emergency repairs. Ask for the call out charge before the engineer sets off."
+     ]
+    },
+    {
+     "h2": "Garage door repair services across Leeds and West Yorkshire",
+     "p": [
+      "Local garage door repair specialists in Leeds fix all types of garage doors, including roller garage doors, sectional doors, up and over doors and roller shutters, and offer garage door installation when a repair is not worth it. Most cover Leeds and the surrounding areas of West Yorkshire, and some offer same day repairs if a garage door is stuck open.",
+      "A garage door that will not open or close is a security risk, so it is worth having it looked at quickly. Regular servicing, such as lubricating rollers and hinges and checking springs and cables, helps existing doors last longer. See our <a href=\"/trades/garage-doors/\">garage door companies in Leeds</a> for new garage doors and repairs."
      ]
     }
    ],
@@ -4077,6 +4084,10 @@
     {
      "q": "Is it worth repairing an old up and over door?",
      "a": "Often yes for a single fault such as a spring or cable. If the door is rusted or the repairs keep adding up, a new door may be better value."
+    },
+    {
+     "q": "Is there a call out charge for garage door repairs?",
+     "a": "Often yes, especially for emergency call outs. Checkatrade puts an emergency garage door service at £115 to £198."
     }
    ]
   },
@@ -4084,7 +4095,7 @@
    "trade": "electricians",
    "slug": "consumer-unit-replacement",
    "name": "Consumer unit (fuse box) replacement",
-   "title": "Consumer Unit Replacement Leeds: Fuse Box Replacement Costs (2026)",
+   "title": "Consumer Unit Replacement Leeds: Fuse Box Replacement and Consumer Unit Upgrade Costs (2026)",
    "description": "Consumer unit replacement in Leeds: 2026 costs for a new fuse box, RCBO boards, signs you need one, Part P certificates and what an electrician will test.",
    "h1": "Consumer unit and fuse box replacement in Leeds",
    "intro": "An old fuse box with rewirable fuses, a plastic consumer unit, trips that keep cutting the power, or an EICR that says the board needs replacing. Here is what consumer unit replacement costs in Leeds in 2026 and what is involved.",
@@ -4096,7 +4107,7 @@
      ]
     },
     {
-     "h2": "Signs you need a new consumer unit",
+     "h2": "Signs your fuse box or fuse board needs replacing",
      "ul": [
       "An old fuse box with rewirable fuses or a wooden back board",
       "A plastic consumer unit in a home that has never had a metal clad board",
@@ -4107,7 +4118,7 @@
      ]
     },
     {
-     "h2": "RCBO and RCD boards",
+     "h2": "Modern consumer units: RCBO, RCD and surge protection",
      "p": [
       "Modern consumer units protect people from electric shock using RCDs, which cut the power if current leaks to earth. An RCBO board gives every circuit its own RCD and breaker, so one fault only trips that circuit rather than half the house. It costs a little more but is now the most common choice."
      ]
@@ -4119,9 +4130,16 @@
      ]
     },
     {
-     "h2": "What happens on the day",
+     "h2": "Consumer unit installation: what happens on the day",
      "p": [
       "Most replacements take four to eight hours, and the power is off for most of that time. The electrician tests every circuit before and after the swap. If the tests find faults in the wiring, such as no earthing, the board cannot be signed off until they are fixed, which can add to the cost. For older wiring, see our page on <a href=\"/trades/electricians/house-rewiring/\">house rewiring</a>, and for a full safety check, our <a href=\"/trades/electricians/eicr/\">EICR page</a>."
+     ]
+    },
+    {
+     "h2": "Consumer unit upgrades in Leeds homes",
+     "p": [
+      "A consumer unit upgrade is one of the most common jobs for electricians across Leeds, from old rewireable fuse boards in terraced houses to plastic consumer units in 1990s homes. Under the 18th edition of the IET Wiring Regulations, a consumer unit in a dwelling should have a non combustible enclosure, usually a metal consumer unit, and most new boards include surge protection.",
+      "Ask a qualified electrician whether the price covers testing and certification, notifying building control, labelling the circuits and taking away the old board. The number of circuits affects the size and cost of the new board. If the electrical installation condition report shows the wiring is old, the electrician may recommend a partial or full rewire before a new consumer unit can be fitted safely."
      ]
     }
    ],
@@ -4145,6 +4163,10 @@
     {
      "q": "What is the difference between a fuse box and a consumer unit?",
      "a": "They do the same job. Fuse box usually means an older board with fuses, and consumer unit a modern board with circuit breakers and RCDs."
+    },
+    {
+     "q": "Can I replace a consumer unit myself?",
+     "a": "No. It is notifiable electrical work and should be done by a registered electrician who can test and certify it."
     }
    ]
   },
@@ -4152,7 +4174,7 @@
    "trade": "gas-engineers",
    "slug": "gas-safety-certificate",
    "name": "Gas safety certificate (landlord CP12)",
-   "title": "Gas Safety Certificate Leeds: Landlord CP12 Costs and Rules (2026)",
+   "title": "Gas Safety Certificate Leeds: Landlord Gas Safety Checks and CP12 Costs (2026)",
    "description": "Landlord gas safety certificates in Leeds: 2026 CP12 costs, what the check covers, landlord rules, deadlines for tenants, and what happens if an appliance fails.",
    "h1": "Landlord gas safety certificates (CP12) in Leeds",
    "intro": "Every landlord with gas appliances in a rented home needs a gas safety check each year. Here is what a CP12 gas safety certificate costs in Leeds in 2026, what the engineer checks and the rules landlords must follow.",
@@ -4164,7 +4186,7 @@
      ]
     },
     {
-     "h2": "Landlord gas safety rules",
+     "h2": "Landlord gas safety certificate rules",
      "ul": [
       "Every gas appliance, fitting and flue you provide must have a safety check every 12 months",
       "The check must be done by a Gas Safe registered engineer",
@@ -4174,7 +4196,7 @@
      ]
     },
     {
-     "h2": "What the engineer checks",
+     "h2": "What an annual gas safety check includes",
      "p": [
       "The engineer checks each gas appliance for gas tightness, burner pressure or gas rate, safe operation of safety devices, ventilation, and that flues and chimneys take fumes away properly. The record lists each appliance, any defects found and any action taken. It is often called a CP12, after the old CORGI form."
      ]
@@ -4189,6 +4211,13 @@
      "h2": "Other landlord checks in Leeds",
      "p": [
       "Landlords also need an electrical safety check (EICR) at least every five years, a valid EPC, and smoke and carbon monoxide alarms. Some parts of Leeds need a selective licence too. See our <a href=\"/trades/electricians/eicr/\">EICR page</a> and our guide to <a href=\"/guides/selective-licensing-leeds/\">selective licensing in Leeds</a>."
+     ]
+    },
+    {
+     "h2": "Booking a gas safety check in Leeds",
+     "p": [
+      "A landlord gas safety check is a legal requirement for landlords of rental property in Leeds and across West Yorkshire. Landlords and letting agents usually book a Gas Safe registered engineer or heating engineer to check every gas appliance, fitting and flue in the property, and many combine it with a boiler service on the same visit. Portfolio landlords can often get a lower price for several properties.",
+      "You can renew the check up to two months before the current certificate expires and keep the same annual date. Tell the tenant in advance and arrange access. Leeds City Council carries out free annual gas checks for its own council tenants. For boiler installation or repairs found during the check, see our <a href=\"/trades/gas-engineers/\">gas engineers in Leeds</a>."
      ]
     }
    ],
@@ -4212,6 +4241,10 @@
     {
      "q": "What is a CP12?",
      "a": "A CP12 is the common name for the landlord gas safety record, the certificate the engineer gives you after the check."
+    },
+    {
+     "q": "How long does a gas safety check take?",
+     "a": "Usually 30 minutes to an hour, depending on the number of appliances in the property."
     }
    ]
   },
@@ -4219,7 +4252,7 @@
    "trade": "conservatories",
    "slug": "conservatory-roof-replacement",
    "name": "Conservatory roof replacement",
-   "title": "Conservatory Roof Replacement Leeds: Solid, Tiled and Glass Roof Costs (2026)",
+   "title": "Conservatory Roof Replacement Leeds: Solid, Tiled and Glass Conservatory Roofs (2026)",
    "description": "Conservatory roof replacement in Leeds: 2026 costs for solid, tiled, glass and polycarbonate roofs, building regulations, planning and how long the work takes.",
    "h1": "Conservatory roof replacement in Leeds",
    "intro": "A conservatory that is too cold to use in winter and too hot in summer, a leaking polycarbonate roof, or a dated design you want to modernise. Here is what conservatory roof replacement costs in Leeds in 2026, the main roof types and the rules to know.",
@@ -4231,7 +4264,7 @@
      ]
     },
     {
-     "h2": "Types of replacement conservatory roof",
+     "h2": "Conservatory roof options: tiled, glass and polycarbonate",
      "ul": [
       "Solid tiled roof: an insulated roof with lightweight tiles, inside plastered like a normal ceiling",
       "Glass roof: modern solar control glass that reduces glare and heat",
@@ -4240,7 +4273,7 @@
      ]
     },
     {
-     "h2": "Solid conservatory roofs",
+     "h2": "Solid tiled conservatory roof systems",
      "p": [
       "A solid roof is the most popular upgrade for Leeds conservatories, because it makes the room usable all year round and quieter in the rain. The old roof is removed, the frame is checked and strengthened if needed, and a new insulated roof is built on top. Some systems include a ring beam to carry the extra weight. Ask for structural calculations if the installer says the frame needs reinforcing."
      ]
@@ -4252,7 +4285,7 @@
      ]
     },
     {
-     "h2": "Cheaper options: internal roof insulation",
+     "h2": "Conservatory roof insulation: a cheaper option",
      "p": [
       "If you want a warmer room without a new roof, some firms fit insulated panels or a plastered ceiling inside the existing roof, usually in a day. It costs less but the outer roof stays the same, so it does not fix a leaking or failing roof. For other glazing work, see our <a href=\"/trades/conservatories/\">conservatory companies in Leeds</a>."
      ]
@@ -4261,6 +4294,13 @@
      "h2": "How long does it take?",
      "p": [
       "Most conservatory roof replacements take a few days to a week, depending on the size of the roof and whether the frame needs work. Ask for the timescale and how the room will be kept weatherproof during the job."
+     ]
+    },
+    {
+     "h2": "Conservatory roof conversions in Leeds and Yorkshire",
+     "p": [
+      "A conservatory roof conversion keeps your existing conservatory frames and base but replaces the old conservatory roof with a warm roof, usually a lightweight timber or aluminium roof system with insulation, a tiled outside and a plastered ceiling inside. It is the most common way to make a conservatory warm in winter and cool in summer, so you can use your conservatory all year round.",
+      "Conservatory roof specialists across Leeds and Yorkshire fit solid tiled roofs, glass conservatory roofs with solar control glazing, and hybrid roofs with glazed panels. Ask about the thermal performance of the roof, the guarantee, and whether building control sign off is included in the conservatory roof cost."
      ]
     }
    ],
@@ -4291,7 +4331,7 @@
    "trade": "flooring-fitters",
    "slug": "resin-garage-floors",
    "name": "Resin garage floors",
-   "title": "Resin Garage Floors Leeds: Epoxy Garage Floor Costs and Coatings (2026)",
+   "title": "Resin Garage Floors Leeds: Epoxy Resin Flooring and Garage Floor Coating Costs (2026)",
    "description": "Resin and epoxy garage floors in Leeds: 2026 costs per m2 and for single and double garages, coating types, floor preparation and how long they last.",
    "h1": "Resin and epoxy garage floors in Leeds",
    "intro": "Dusty concrete, oil stains, or a garage you want to turn into a gym or workshop. Here is what a resin or epoxy garage floor costs in Leeds in 2026, the main types of coating and what to ask an installer.",
@@ -4303,7 +4343,7 @@
      ]
     },
     {
-     "h2": "Types of resin garage floor",
+     "h2": "Resin flooring systems: epoxy, flake, metallic and PU",
      "ul": [
       "Epoxy floor paint or coating: a thin roller coat, the cheapest option",
       "Two pack epoxy coating: harder wearing and resistant to oil and tyre marks",
@@ -4318,7 +4358,7 @@
      ]
     },
     {
-     "h2": "Why choose a resin garage floor?",
+     "h2": "Why choose epoxy resin flooring for a garage?",
      "p": [
       "A resin garage floor seals the concrete so it stops dusting, resists oil, fuel and chemicals, and is easy to sweep and mop. It suits garages used for cars, gyms, workshops and home offices. Ask for an anti slip finish, as a smooth resin floor can be slippery when wet."
      ]
@@ -4327,6 +4367,13 @@
      "h2": "How long does a resin garage floor take?",
      "p": [
       "Most domestic garage floors take one to three days, including preparation. You can usually walk on the floor within a day, but you may need to wait several days before parking a car on it. Ask the installer for the curing times for their system."
+     ]
+    },
+    {
+     "h2": "Resin flooring specialists in Leeds",
+     "p": [
+      "Resin flooring contractors in Leeds and across Yorkshire lay epoxy resin flooring and polyurethane (PU) floors in homes, garages, showrooms, warehouses and factories. For a domestic garage, a high build epoxy coating or a decorative flake or metallic epoxy finish is most common. Commercial and industrial flooring uses thicker screeds designed for heavy traffic and forklifts.",
+      "A resin floor gives a seamless finish that is easy to clean and resistant to oil and chemicals. Ask for an anti slip finish, a written guarantee and photos of similar flooring projects. Some flooring fitters also lay resin, but a specialist resin flooring company is often the better choice for garage floor coatings."
      ]
     }
    ],
@@ -4358,7 +4405,7 @@
    "trade": "garden-rooms",
    "slug": "pergolas-verandas-and-patio-canopies",
    "name": "Pergolas, verandas and patio canopies",
-   "title": "Pergolas Leeds: Pergolas, Verandas and Patio Canopies, Costs and Planning (2026)",
+   "title": "Pergolas Leeds: Aluminium Pergolas, Verandas, Glass Rooms and Patio Canopies (2026)",
    "description": "Pergolas, verandas and patio canopies in Leeds: 2026 costs, timber, aluminium and louvred pergolas, glass verandas, planning rules and what to ask an installer.",
    "h1": "Pergolas, verandas and patio canopies in Leeds",
    "intro": "Shade and shelter over the patio, a covered seating area you can use in a Leeds shower, or a frame for climbing plants. Here is what pergolas, verandas and patio canopies cost in 2026, the main types and the planning rules.",
@@ -4380,7 +4427,7 @@
      ]
     },
     {
-     "h2": "Timber or aluminium?",
+     "h2": "Timber or aluminium pergolas?",
      "p": [
       "Timber pergolas are cheaper and suit a cottage or natural garden, but need treating every few years in the Leeds climate. Aluminium pergolas and verandas cost more but need very little upkeep and do not rot or warp. Ask about the roof material, drainage into gutters, and how the posts will be fixed to the patio."
      ]
@@ -4392,9 +4439,16 @@
      ]
     },
     {
-     "h2": "Who installs pergolas in Leeds?",
+     "h2": "Pergola installation in Leeds",
      "p": [
       "Landscapers, joiners and garden room companies build timber pergolas. Glass verandas and louvred aluminium pergolas are usually fitted by specialist outdoor living or awning companies. See our <a href=\"/trades/landscapers/\">landscapers in Leeds</a> and <a href=\"/trades/joiners/\">joiners in Leeds</a>."
+     ]
+    },
+    {
+     "h2": "Verandas, glass rooms and awnings in Leeds",
+     "p": [
+      "Outdoor living companies in Leeds and Yorkshire supply and fit aluminium verandas with a fixed glass or polycarbonate roof, bioclimatic pergolas with motorised louvres, and glass rooms with sliding glass walls. Many also fit retractable awnings and shading solutions for patios and decking. These outdoor structures turn a garden into an all weather alfresco space.",
+      "For a timber pergola, a landscaper can build it as part of a wider landscaping project with paving or composite decking. Whoever you choose, ask for expert installation, a written quote for supply and fit, and a guarantee on the frame and any motorised parts. See our <a href=\"/trades/blinds/awnings/\">awnings page</a> and <a href=\"/trades/driveways-and-patios/\">driveway and patio installers</a>."
      ]
     }
    ],
@@ -4419,6 +4473,10 @@
     {
      "q": "Can you use a louvred pergola in the rain?",
      "a": "Yes. When the louvres are closed they form a roof, and rainwater drains away through the frame."
+    },
+    {
+     "q": "Do I need my neighbour's permission for a pergola?",
+     "a": "Not usually, if it is within your boundary and follows permitted development rules. It is still good practice to talk to neighbours first, especially near a shared fence."
     }
    ]
   }
