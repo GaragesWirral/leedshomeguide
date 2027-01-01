@@ -27,13 +27,19 @@ Run `git fetch --depth=1000 origin main` if the clone is shallow, then `npm run 
 
 ## Story ideas already spotted (not yet written)
 - Leeds affordable housing strategy 2026 to 2036 (approved 11 March 2026, so only worth a story if there is a new milestone)
-- EPC reform and the Home Energy Model (new EPC format, delayed)
-- Renters' Rights Act: landlord ombudsman timing (no date on GOV.UK pages read 1 December 2026)
-- Leeds initial budget proposals for 2027/28 and council tax (usually published in December; executive board pages would not load on 1 December 2026)
+- Leeds 2027/28 budget: public consultation dates (not published on pages read 1 January 2027) and the final council tax decision at full council (February 2027). Update leeds-council-tax-2027-28-proposals when decided
+- Renters' Rights Act: landlord ombudsman now due in 2028 (Housing Hub, read 1 January 2027); Awaab's Law and Decent Homes Standard for private renters have no date yet (Awaab's Law private rented consultation closed 18 December 2026, watch for the response)
 - Household Energy Payment: Leeds discretionary fund rules (councils publish by mid February 2027)
 - Ofgem price cap for April to June 2027 (announced by 23 February 2027)
-- Debt Relief Scheme for energy debt (Ofgem to consult on design)
+- Ofgem Debt Relief Scheme: revised design consultation published December 2026 (up to £500 million of old energy debt)
 - Gas standing charges to be removed from 2027 (government has asked Ofgem)
 - Brown bin restart date for spring 2027
 - Calverley River Bridge repairs (A6120 Horsforth to Rodley, footway works December and January, into 2028)
+- A64 bus improvement works starting (Leeds news 18 December 2026)
 - Rent increase challenges moving from the tribunal to the Valuation Office (no date yet)
+- HMO permitted development rights: government to consult in 2027 on removing the right to turn a family home into a small HMO without planning permission (Hope for Britain plan, 17 December 2026). Leeds angle: Article 4 areas already exist
+- Your First Home: applications open February 2027; update the story with the opening date and full eligibility rules
+- Reformed EPCs: legislation expected first half of 2027; update new-epc-ratings-confirmed-2027 when laid
+- Leeds Local Plan drop ins in Allerton Bywater, Beeston, Pudsey, Rothwell and Scholes (dates to be announced)
+- Leeds flood resilience and flood alerts (council reminder 10 December 2026), worth a story if there is a flood event or new scheme
+- Commonhold and Leasehold Reform Bill (introduced 19 November 2026)
